@@ -25,3 +25,10 @@ if upload.fb_enabled():
     pg = requests.get(f"{upload.GRAPH}/me/accounts", params={'fields': 'id,name', 'access_token': os.environ['FB_PAGE_TOKEN']}, timeout=30).json()
     for p in pg.get('data', []): print('  token can manage page:', p.get('name'), p.get('id'))
 else: print('Facebook: not set')
+if os.environ.get('TG_TOKEN'):
+    try:
+        me = requests.get('https://api.telegram.org/' + 'b' + 'ot' + os.environ['TG_TOKEN'].strip() + '/getMe', timeout=30).json()
+        print('Telegram bot:', (me.get('result') or {}).get('username'), me.get('description', ''))
+        wh = requests.get('https://api.telegram.org/' + 'b' + 'ot' + os.environ['TG_TOKEN'].strip() + '/getWebhookInfo', timeout=30).json()
+        print('Telegram webhook set:', bool((wh.get('result') or {}).get('url')), '| pending updates:', (wh.get('result') or {}).get('pending_update_count'))
+    except Exception as e: print('Telegram check failed:', str(e)[:150])

@@ -9,6 +9,8 @@ STATE = os.path.join(ROOT, 'state', 'state.json')
 WORK = os.path.join(ROOT, 'work')
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 TOPICS = json.load(open(os.path.join(ROOT, 'topics.json')))
+EPFILE = os.path.join(ROOT, 'episodes.json')
+READY = {e['id']: e for e in (json.load(open(EPFILE)) if os.path.exists(EPFILE) else [])}
 
 def now(): return dt.datetime.now(dt.timezone.utc)
 def log(*a): print(now().strftime('%H:%M:%S'), *a, flush=True)
@@ -57,7 +59,14 @@ def pick_topic(st, user_topic=None):
     if user_topic:
         topic, tid = user_topic, 'u-' + re.sub(r'\W+', '-', user_topic.lower())[:40]
     else:
-        used = set(st['used_topics']); pool = [t for t in TOPICS if t['id'] not in used]
+        used = set(st['used_topics']); ready = [k for k in READY if k not in used]
+        if ready:
+            tid = ready[0]; topic = READY[tid].get('yt_title', tid)
+            iid = now().strftime('%Y%m%d%H%M%S')
+            st['items'][iid] = {'stage': 'need_script', 'topic': topic, 'ready': tid, 'created': now().isoformat()}
+            st['used_topics'].append(tid); log('new case (ready script):', topic)
+            return iid
+        pool = [t for t in TOPICS if t['id'] not in used]
         if pool: pick = pool[0] if not st['posted'] and pool[0]['id'] == 'antwerp-2003' else random.choice(pool); topic, tid = pick['topic'], pick['id']
         else:
             done = [t['topic'] for t in TOPICS] + [p['topic'] for p in st['posted']]
@@ -73,8 +82,18 @@ def pick_topic(st, user_topic=None):
 
 def make_script(st, iid, notes=None):
     it = st['items'][iid]
+    if not it.get('ready'):
+        it['ready'] = next((t['id'] for t in TOPICS if t['topic'] == it['topic'] and t['id'] in READY), None)
+    if it.get('ready') in READY and not notes:
+        ep = json.loads(json.dumps(READY[it['ready']])); ep['topic'] = it['topic']
+        it.update(script=ep, stage='make', script_model='hand-written'); shutil.rmtree(os.path.join(WORK, iid), ignore_errors=True); return
     try: ep, model = writer.write(it['topic'], notes=notes, previous=it.get('script'), fact_sheet=(it.get('script') or {}).get('facts'))
-    except gemini.QuotaExhausted as e: log('gemini quota: script later |', str(e)[:300]); return
+    except gemini.QuotaExhausted as e:
+        log('gemini quota: script later |', str(e)[:300])
+        if notes or not it.get('quota_told'):
+            it['quota_told'] = True; say(st, "⚠️ Gemini can't write right now (free tier not available on this key). " + ("Your change will be made when it works again." if notes else "I'll use the ready scripts."))
+        if not notes and not it.get('ready'): it['stage'] = 'dropped'
+        return
     except Exception as e:
         log('script failed:', str(e)[:300]); it['script_fail'] = it.get('script_fail', 0) + 1
         if it['script_fail'] >= 3: it['stage'] = 'dropped'; say(st, f"⚠️ Couldn't write a good script for \"{it['topic']}\". Skipped it.")

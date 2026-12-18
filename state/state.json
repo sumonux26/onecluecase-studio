@@ -1,8 +1,16 @@
 {
- "tg_chat": null,
- "tg_offset": 0,
- "items": {},
- "used_topics": [],
+ "tg_chat": 1627057008,
+ "tg_offset": 480060856,
+ "items": {
+  "20261218172801": {
+   "stage": "need_script",
+   "topic": "Antwerp Diamond Heist 2003: the gang was caught because of a half-eaten salami sandwich dumped in the woods",
+   "created": "2026-12-18T17:28:01.664775+00:00"
+  }
+ },
+ "used_topics": [
+  "antwerp-2003"
+ ],
  "posted": [],
  "paused": false,
  "case_no": 0

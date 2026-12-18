@@ -3,9 +3,125 @@
  "tg_offset": 480060856,
  "items": {
   "20261218172801": {
-   "stage": "need_script",
+   "stage": "preview",
    "topic": "Antwerp Diamond Heist 2003: the gang was caught because of a half-eaten salami sandwich dumped in the woods",
-   "created": "2026-12-18T17:28:01.664775+00:00"
+   "created": "2026-12-18T17:28:01.664775+00:00",
+   "ready": "antwerp-2003",
+   "script": {
+    "id": "antwerp-2003",
+    "title": "THE SANDWICH HEIST",
+    "thumb_words": [
+     "ONE",
+     "BITE."
+    ],
+    "money": "$100 MILLION",
+    "yt_title": "They Robbed the World's Safest Vault... Then a Sandwich Got Them Caught",
+    "description": "In 2003 a gang emptied the vault of the Antwerp Diamond Centre. A bag of trash dumped in the woods, with a half eaten salami sandwich, led police to them.",
+    "tags": [
+     "antwerp diamond heist",
+     "true crime",
+     "heist",
+     "diamonds",
+     "one clue case",
+     "shorts",
+     "crime story",
+     "belgium",
+     "dna",
+     "cartoon"
+    ],
+    "place": "Antwerp, Belgium",
+    "year": "2003",
+    "setting": "vault",
+    "villain": "thief",
+    "crew": 3,
+    "disguise": true,
+    "finder": "farmer",
+    "loot": "diamonds",
+    "clue": "sandwich",
+    "found_items": [
+     "receipt",
+     "tape"
+    ],
+    "security": [
+     {
+      "icon": "sensor",
+      "label": "HEAT",
+      "word": "Heat"
+     },
+     {
+      "icon": "laser",
+      "label": "RADAR",
+      "word": "radar"
+     },
+     {
+      "icon": "lock",
+      "label": "MAGNET",
+      "word": "magnetic"
+     },
+     {
+      "icon": "safe",
+      "label": "100M CODES",
+      "word": "lock"
+     }
+    ],
+    "amount": "$100 MILLION",
+    "sentence": "PRISON",
+    "beats": [
+     {
+      "line": "This gang beat the safest vault on Earth. Then a sandwich sent them to prison.",
+      "word": "sandwich",
+      "label": "SAFEST VAULT ON EARTH"
+     },
+     {
+      "line": "Antwerp, 2003. One thief rented an office inside the diamond centre, and played a diamond dealer for two years.",
+      "word": "played",
+      "label": "UNDERCOVER"
+     },
+     {
+      "line": "Below him sat the vault. Ten layers of security. Heat sensors, radar, a magnetic field, and a lock with a hundred million combinations.",
+      "word": "combinations",
+      "label": "UNBREAKABLE"
+     },
+     {
+      "line": "Over one weekend, they beat them all, and emptied box after box. Around a hundred million dollars, gone.",
+      "word": "hundred",
+      "label": "GONE"
+     },
+     {
+      "line": "But on the drive out, one of them panicked, and dumped their trash in the woods.",
+      "word": "dumped",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "A local man found it. Inside were receipts, a video tape, and a half eaten salami sandwich.",
+      "word": "sandwich",
+      "label": "THE CLUE",
+      "item_words": [
+       "receipts",
+       "video"
+      ]
+     },
+     {
+      "line": "The DNA on that sandwich matched one of the thieves. The gang went to prison.",
+      "word": "prison",
+      "label": "DNA MATCH"
+     },
+     {
+      "line": "But most of the diamonds were never found. Where would you hide them?",
+      "word": "Where",
+      "label": "NEVER FOUND"
+     }
+    ],
+    "topic": "Antwerp Diamond Heist 2003: the gang was caught because of a half-eaten salami sandwich dumped in the woods",
+    "number": 1
+   },
+   "script_model": "hand-written",
+   "number": 1,
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261218172801/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261218172801/thumb.jpg",
+   "duration": 50.2,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218172801.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218172801_thumb.jpg"
   }
  },
  "used_topics": [

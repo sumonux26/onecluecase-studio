@@ -122,10 +122,127 @@
    "duration": 50.2,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218172801.mp4",
    "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218172801_thumb.jpg"
+  },
+  "20261218205119": {
+   "stage": "preview",
+   "topic": "They Pulled Off the Great Train Robbery... Then Played Monopoly With the Money",
+   "ready": "train-1963",
+   "created": "2026-12-18T20:51:19.025747+00:00",
+   "script": {
+    "id": "train-1963",
+    "title": "THE MONOPOLY ROBBERS",
+    "thumb_words": [
+     "ONE",
+     "GAME."
+    ],
+    "money": "£2.6 MILLION",
+    "yt_title": "They Pulled Off the Great Train Robbery... Then Played Monopoly With the Money",
+    "description": "In 1963 a gang stopped a Royal Mail train in England and took 2.6 million pounds. At their farm hideout they left fingerprints on a Monopoly board and a ketchup bottle.",
+    "tags": [
+     "great train robbery",
+     "true crime",
+     "heist",
+     "monopoly",
+     "one clue case",
+     "shorts",
+     "uk history",
+     "crime story",
+     "fingerprints",
+     "cartoon"
+    ],
+    "place": "Buckinghamshire, UK",
+    "year": "1963",
+    "setting": "street",
+    "villain": "thief",
+    "crew": 3,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "cash",
+    "clue": "fingerprint",
+    "found_items": [
+     "bottle"
+    ],
+    "security": [
+     {
+      "icon": "guard",
+      "label": "GUARDS",
+      "word": "guards"
+     },
+     {
+      "icon": "lock",
+      "label": "LOCKED CARS",
+      "word": "locked"
+     },
+     {
+      "icon": "alarm",
+      "label": "SIGNALS",
+      "word": "signal"
+     }
+    ],
+    "amount": "£2.6 MILLION",
+    "sentence": "30 YEARS",
+    "beats": [
+     {
+      "line": "They robbed a mail train of millions. Then a board game sent them to prison.",
+      "word": "game",
+      "label": "THE GREAT TRAIN ROBBERY"
+     },
+     {
+      "line": "England, 1963. A gang of around fifteen men rigged a railway signal to red, in the middle of the night.",
+      "word": "red",
+      "label": "FAKE SIGNAL"
+     },
+     {
+      "line": "The train carried old bank notes in locked cars, with guards on board, on a secret night route.",
+      "word": "guards",
+      "label": "MONEY TRAIN"
+     },
+     {
+      "line": "The train stopped. They unloaded over a hundred mail sacks in minutes. Two point six million pounds.",
+      "word": "sacks",
+      "label": "GONE"
+     },
+     {
+      "line": "Then they hid at an old farm, and passed the time playing Monopoly with real stolen money.",
+      "word": "Monopoly",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "Police found the farm. On the Monopoly board and a ketchup bottle, they found fingerprints.",
+      "word": "fingerprints",
+      "label": "THE CLUE",
+      "item_words": [
+       "Monopoly",
+       "ketchup"
+      ]
+     },
+     {
+      "line": "The prints matched the gang one by one. Several got thirty years in prison.",
+      "word": "prison",
+      "label": "PRINT MATCH"
+     },
+     {
+      "line": "But most of the money was never found. Where did it go?",
+      "word": "Where",
+      "label": "NEVER FOUND"
+     }
+    ],
+    "topic": "They Pulled Off the Great Train Robbery... Then Played Monopoly With the Money",
+    "number": 2
+   },
+   "script_model": "hand-written",
+   "number": 2,
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261218205119/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261218205119/thumb.jpg",
+   "duration": 45.8,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218205119.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218205119_thumb.jpg",
+   "tg_msg": 9
   }
  },
  "used_topics": [
-  "antwerp-2003"
+  "antwerp-2003",
+  "train-1963"
  ],
  "posted": [],
  "paused": false,

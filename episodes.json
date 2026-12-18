@@ -1,0 +1,1548 @@
+[
+ {
+  "id": "antwerp-2003",
+  "title": "THE SANDWICH HEIST",
+  "thumb_words": [
+   "ONE",
+   "BITE."
+  ],
+  "money": "$100 MILLION",
+  "yt_title": "They Robbed the World's Safest Vault... Then a Sandwich Got Them Caught",
+  "description": "In 2003 a gang emptied the vault of the Antwerp Diamond Centre. A bag of trash dumped in the woods, with a half eaten salami sandwich, led police to them.",
+  "tags": [
+   "antwerp diamond heist",
+   "true crime",
+   "heist",
+   "diamonds",
+   "one clue case",
+   "shorts",
+   "crime story",
+   "belgium",
+   "dna",
+   "cartoon"
+  ],
+  "place": "Antwerp, Belgium",
+  "year": "2003",
+  "setting": "vault",
+  "villain": "thief",
+  "crew": 3,
+  "disguise": true,
+  "finder": "farmer",
+  "loot": "diamonds",
+  "clue": "sandwich",
+  "found_items": [
+   "receipt",
+   "tape"
+  ],
+  "security": [
+   {
+    "icon": "sensor",
+    "label": "HEAT",
+    "word": "Heat"
+   },
+   {
+    "icon": "laser",
+    "label": "RADAR",
+    "word": "radar"
+   },
+   {
+    "icon": "lock",
+    "label": "MAGNET",
+    "word": "magnetic"
+   },
+   {
+    "icon": "safe",
+    "label": "100M CODES",
+    "word": "lock"
+   }
+  ],
+  "amount": "$100 MILLION",
+  "sentence": "PRISON",
+  "beats": [
+   {
+    "line": "This gang beat the safest vault on Earth. Then a sandwich sent them to prison.",
+    "word": "sandwich",
+    "label": "SAFEST VAULT ON EARTH"
+   },
+   {
+    "line": "Antwerp, 2003. One thief rented an office inside the diamond centre, and played a diamond dealer for two years.",
+    "word": "played",
+    "label": "UNDERCOVER"
+   },
+   {
+    "line": "Below him sat the vault. Ten layers of security. Heat sensors, radar, a magnetic field, and a lock with a hundred million combinations.",
+    "word": "combinations",
+    "label": "UNBREAKABLE"
+   },
+   {
+    "line": "Over one weekend, they beat them all, and emptied box after box. Around a hundred million dollars, gone.",
+    "word": "hundred",
+    "label": "GONE"
+   },
+   {
+    "line": "But on the drive out, one of them panicked, and dumped their trash in the woods.",
+    "word": "dumped",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "A local man found it. Inside were receipts, a video tape, and a half eaten salami sandwich.",
+    "word": "sandwich",
+    "label": "THE CLUE",
+    "item_words": [
+     "receipts",
+     "video"
+    ]
+   },
+   {
+    "line": "The DNA on that sandwich matched one of the thieves. The gang went to prison.",
+    "word": "prison",
+    "label": "DNA MATCH"
+   },
+   {
+    "line": "But most of the diamonds were never found. Where would you hide them?",
+    "word": "Where",
+    "label": "NEVER FOUND"
+   }
+  ]
+ },
+ {
+  "id": "train-1963",
+  "title": "THE MONOPOLY ROBBERS",
+  "thumb_words": [
+   "ONE",
+   "GAME."
+  ],
+  "money": "£2.6 MILLION",
+  "yt_title": "They Pulled Off the Great Train Robbery... Then Played Monopoly With the Money",
+  "description": "In 1963 a gang stopped a Royal Mail train in England and took 2.6 million pounds. At their farm hideout they left fingerprints on a Monopoly board and a ketchup bottle.",
+  "tags": [
+   "great train robbery",
+   "true crime",
+   "heist",
+   "monopoly",
+   "one clue case",
+   "shorts",
+   "uk history",
+   "crime story",
+   "fingerprints",
+   "cartoon"
+  ],
+  "place": "Buckinghamshire, UK",
+  "year": "1963",
+  "setting": "street",
+  "villain": "thief",
+  "crew": 3,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "cash",
+  "clue": "fingerprint",
+  "found_items": [
+   "bottle"
+  ],
+  "security": [
+   {
+    "icon": "guard",
+    "label": "GUARDS",
+    "word": "guards"
+   },
+   {
+    "icon": "lock",
+    "label": "LOCKED CARS",
+    "word": "locked"
+   },
+   {
+    "icon": "alarm",
+    "label": "SIGNALS",
+    "word": "signal"
+   }
+  ],
+  "amount": "£2.6 MILLION",
+  "sentence": "30 YEARS",
+  "beats": [
+   {
+    "line": "They robbed a mail train of millions. Then a board game sent them to prison.",
+    "word": "game",
+    "label": "THE GREAT TRAIN ROBBERY"
+   },
+   {
+    "line": "England, 1963. A gang of around fifteen men rigged a railway signal to red, in the middle of the night.",
+    "word": "red",
+    "label": "FAKE SIGNAL"
+   },
+   {
+    "line": "The train carried old bank notes in locked cars, with guards on board, on a secret night route.",
+    "word": "guards",
+    "label": "MONEY TRAIN"
+   },
+   {
+    "line": "The train stopped. They unloaded over a hundred mail sacks in minutes. Two point six million pounds.",
+    "word": "sacks",
+    "label": "GONE"
+   },
+   {
+    "line": "Then they hid at an old farm, and passed the time playing Monopoly with real stolen money.",
+    "word": "Monopoly",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "Police found the farm. On the Monopoly board and a ketchup bottle, they found fingerprints.",
+    "word": "fingerprints",
+    "label": "THE CLUE",
+    "item_words": [
+     "Monopoly",
+     "ketchup"
+    ]
+   },
+   {
+    "line": "The prints matched the gang one by one. Several got thirty years in prison.",
+    "word": "prison",
+    "label": "PRINT MATCH"
+   },
+   {
+    "line": "But most of the money was never found. Where did it go?",
+    "word": "Where",
+    "label": "NEVER FOUND"
+   }
+  ]
+ },
+ {
+  "id": "mona-lisa-1911",
+  "title": "THE MONA LISA THIEF",
+  "thumb_words": [
+   "ONE",
+   "LETTER."
+  ],
+  "money": "PRICELESS",
+  "yt_title": "A Worker Walked Out With the Mona Lisa... Then One Letter Gave Him Away",
+  "description": "In 1911 the Mona Lisa vanished from the Louvre. Two years later the thief, a former Louvre worker, wrote to an art dealer in Florence offering to sell it.",
+  "tags": [
+   "mona lisa theft",
+   "louvre",
+   "art heist",
+   "true crime",
+   "one clue case",
+   "shorts",
+   "history",
+   "paris",
+   "cartoon",
+   "crime story"
+  ],
+  "place": "Paris, France",
+  "year": "1911",
+  "setting": "museum",
+  "villain": "suit",
+  "crew": 1,
+  "disguise": true,
+  "finder": "suit",
+  "loot": "painting",
+  "clue": "letter",
+  "found_items": [
+   "photo"
+  ],
+  "security": [
+   {
+    "icon": "guard",
+    "label": "GUARDS",
+    "word": "guards"
+   },
+   {
+    "icon": "lock",
+    "label": "GLASS CASE",
+    "word": "glass"
+   },
+   {
+    "icon": "fence",
+    "label": "FRAME",
+    "word": "frame"
+   }
+  ],
+  "amount": "PRICELESS",
+  "sentence": "ARRESTED",
+  "beats": [
+   {
+    "line": "The most famous painting in the world vanished. One letter brought it home.",
+    "word": "letter",
+    "label": "THE MONA LISA"
+   },
+   {
+    "line": "Paris, 1911. A man who once worked at the Louvre slipped inside, dressed in a white worker smock.",
+    "word": "smock",
+    "label": "INSIDE MAN"
+   },
+   {
+    "line": "The Mona Lisa hung on the wall with guards nearby, behind a glass case he had helped to build.",
+    "word": "glass",
+    "label": "PROTECTED"
+   },
+   {
+    "line": "Early on a Monday, the museum was closed. He took it off the wall, and walked out with it under his smock.",
+    "word": "walked",
+    "label": "GONE"
+   },
+   {
+    "line": "Two years later, he wrote to an art dealer in Florence, and offered to sell it.",
+    "word": "wrote",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "The dealer agreed to meet. In a hotel room, the thief opened a trunk, and there it was.",
+    "word": "trunk",
+    "label": "FOUND IT"
+   },
+   {
+    "line": "The dealer called the police, and the thief was arrested that same day.",
+    "word": "arrested",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "Before the theft, few people knew this painting. After it, everyone did. Was the theft what made it famous?",
+    "word": "famous",
+    "label": "WORLD FAMOUS"
+   }
+  ]
+ },
+ {
+  "id": "silk-road-gmail",
+  "title": "THE GMAIL MISTAKE",
+  "thumb_words": [
+   "ONE",
+   "EMAIL."
+  ],
+  "money": "$1 BILLION",
+  "yt_title": "He Ran a Billion Dollar Dark Web Market... Then Posted His Own Gmail",
+  "description": "Ross Ulbricht ran the Silk Road market in secret as Dread Pirate Roberts. An investigator found an old forum post where he had used his real Gmail address.",
+  "tags": [
+   "silk road",
+   "dark web",
+   "ross ulbricht",
+   "true crime",
+   "bitcoin",
+   "one clue case",
+   "shorts",
+   "hacker",
+   "cartoon",
+   "crime story"
+  ],
+  "place": "San Francisco, USA",
+  "year": "2013",
+  "setting": "online",
+  "villain": "suit",
+  "crew": 1,
+  "disguise": true,
+  "finder": "detective",
+  "loot": "crypto",
+  "clue": "email",
+  "found_items": [
+   "laptop"
+  ],
+  "security": [
+   {
+    "icon": "password",
+    "label": "TOR",
+    "word": "Tor"
+   },
+   {
+    "icon": "lock",
+    "label": "BITCOIN",
+    "word": "bitcoin"
+   },
+   {
+    "icon": "sensor",
+    "label": "FAKE NAME",
+    "word": "name"
+   }
+  ],
+  "amount": "$1 BILLION",
+  "sentence": "LIFE",
+  "beats": [
+   {
+    "line": "He built a hidden market worth over a billion dollars. Then he forgot one old email.",
+    "word": "email",
+    "label": "DARK WEB BOSS"
+   },
+   {
+    "line": "He called himself Dread Pirate Roberts, and ran the Silk Road site from coffee shops.",
+    "word": "Pirate",
+    "label": "SECRET NAME"
+   },
+   {
+    "line": "Every step was hidden. The Tor network, payments in bitcoin, and a fake name nobody could trace.",
+    "word": "name",
+    "label": "UNTRACEABLE"
+   },
+   {
+    "line": "For over two years, the site sold illegal goods, and over a billion dollars moved through it.",
+    "word": "billion",
+    "label": "BILLIONS"
+   },
+   {
+    "line": "But in the very beginning, he had posted about the site on a forum, and later left his real Gmail there.",
+    "word": "Gmail",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "Years later, a tax investigator searched old forums, and found that one email address.",
+    "word": "email",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "Agents arrested him in a library, with his laptop still open. He was sentenced to life.",
+    "word": "arrested",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "One old post undid years of hiding. Could you stay hidden online forever?",
+    "word": "forever",
+    "label": "NOTHING IS HIDDEN"
+   }
+  ]
+ },
+ {
+  "id": "bangladesh-bank",
+  "title": "THE TYPO HEIST",
+  "thumb_words": [
+   "ONE",
+   "TYPO."
+  ],
+  "money": "$951 MILLION",
+  "yt_title": "Hackers Tried to Steal $951 Million... A Spelling Mistake Stopped Them",
+  "description": "In 2016 hackers used the SWIFT network to try to move 951 million dollars from Bangladesh Bank's account in New York. A misspelled word stopped most of it.",
+  "tags": [
+   "bangladesh bank heist",
+   "cyber heist",
+   "swift",
+   "hackers",
+   "true crime",
+   "one clue case",
+   "shorts",
+   "typo",
+   "cartoon",
+   "bank robbery"
+  ],
+  "place": "Dhaka, Bangladesh",
+  "year": "2016",
+  "setting": "online",
+  "villain": "thief",
+  "crew": 2,
+  "disguise": false,
+  "finder": "suit",
+  "loot": "cash",
+  "clue": "letter",
+  "found_items": [
+   "laptop"
+  ],
+  "security": [
+   {
+    "icon": "password",
+    "label": "SWIFT",
+    "word": "SWIFT"
+   },
+   {
+    "icon": "lock",
+    "label": "NY FED",
+    "word": "Fed"
+   },
+   {
+    "icon": "alarm",
+    "label": "CHECKS",
+    "word": "checks"
+   }
+  ],
+  "amount": "$951 MILLION",
+  "sentence": "",
+  "beats": [
+   {
+    "line": "Hackers tried to steal almost a billion dollars from a bank. A typo stopped them.",
+    "word": "typo",
+    "label": "CYBER HEIST"
+   },
+   {
+    "line": "Bangladesh, 2016. Hackers broke into the central bank computers, and waited quietly for months.",
+    "word": "waited",
+    "label": "HIDDEN"
+   },
+   {
+    "line": "Their target was the bank's money in New York, guarded by the SWIFT system and the US Fed, and many checks.",
+    "word": "checks",
+    "label": "SECURE"
+   },
+   {
+    "line": "Over one weekend, they sent dozens of payment orders. Nine hundred fifty one million dollars.",
+    "word": "million",
+    "label": "SENT"
+   },
+   {
+    "line": "But in one order, they spelled foundation wrong. They typed fandation.",
+    "word": "fandation",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "A bank checking the payment noticed the strange spelling, and asked questions.",
+    "word": "spelling",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "Most of the orders were stopped. Around eighty one million still got away.",
+    "word": "stopped",
+    "label": "BLOCKED"
+   },
+   {
+    "line": "One letter saved hundreds of millions. Do you check your spelling now?",
+    "word": "spelling",
+    "label": "ONE LETTER"
+   }
+  ]
+ },
+ {
+  "id": "colonel-blood",
+  "title": "THE CROWN JEWELS",
+  "thumb_words": [
+   "FAKE",
+   "PRIEST."
+  ],
+  "money": "CROWN JEWELS",
+  "yt_title": "He Tried to Steal the Crown Jewels Dressed as a Priest... and the King Forgave Him",
+  "description": "In 1671 Thomas Blood, disguised as a parson, befriended the keeper of the Crown Jewels and tried to steal them from the Tower of London.",
+  "tags": [
+   "crown jewels",
+   "colonel blood",
+   "tower of london",
+   "history",
+   "true crime",
+   "one clue case",
+   "shorts",
+   "heist",
+   "cartoon",
+   "england"
+  ],
+  "place": "London, England",
+  "year": "1671",
+  "setting": "vault",
+  "villain": "suit",
+  "crew": 3,
+  "disguise": true,
+  "finder": "suit",
+  "loot": "jewels",
+  "clue": "hat",
+  "found_items": [],
+  "security": [
+   {
+    "icon": "guard",
+    "label": "KEEPER",
+    "word": "keeper"
+   },
+   {
+    "icon": "lock",
+    "label": "IRON GRILLE",
+    "word": "grille"
+   },
+   {
+    "icon": "fence",
+    "label": "TOWER",
+    "word": "Tower"
+   }
+  ],
+  "amount": "CROWN JEWELS",
+  "sentence": "PARDONED",
+  "beats": [
+   {
+    "line": "A fake priest tried to steal the King's crown. And the King let him go.",
+    "word": "priest",
+    "label": "CROWN JEWELS"
+   },
+   {
+    "line": "London, 1671. Thomas Blood dressed as a priest, and became friends with the old jewel keeper.",
+    "word": "priest",
+    "label": "UNDERCOVER"
+   },
+   {
+    "line": "The jewels sat in the Tower of London, behind an iron grille, watched by the keeper.",
+    "word": "keeper",
+    "label": "GUARDED"
+   },
+   {
+    "line": "One morning, his gang knocked the keeper down, flattened the crown, and hid it under a cloak.",
+    "word": "crown",
+    "label": "STOLEN"
+   },
+   {
+    "line": "But the keeper's son came home at that exact moment, and raised the alarm.",
+    "word": "alarm",
+    "label": "BAD TIMING"
+   },
+   {
+    "line": "Guards chased the gang through the Tower, and grabbed Blood before he reached his horse.",
+    "word": "grabbed",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "Then the King met him in person. And instead of punishing him, he forgave him.",
+    "word": "forgave",
+    "label": "PARDONED"
+   },
+   {
+    "line": "Nobody knows why the King let him go. Why do you think he did it?",
+    "word": "Why",
+    "label": "STILL A MYSTERY"
+   }
+  ]
+ },
+ {
+  "id": "hatton-garden",
+  "title": "THE GRANDPA GANG",
+  "thumb_words": [
+   "WRONG",
+   "CAR."
+  ],
+  "money": "£14 MILLION",
+  "yt_title": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Gave Them Away",
+  "description": "Over Easter 2015 a gang of older men drilled through a concrete wall into the Hatton Garden safe deposit vault in London. A car caught on camera led police to them.",
+  "tags": [
+   "hatton garden heist",
+   "true crime",
+   "heist",
+   "london",
+   "one clue case",
+   "shorts",
+   "vault",
+   "crime story",
+   "cartoon",
+   "uk"
+  ],
+  "place": "London, UK",
+  "year": "2015",
+  "setting": "vault",
+  "villain": "thief",
+  "crew": 3,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "jewels",
+  "clue": "plate",
+  "found_items": [
+   "cctv"
+  ],
+  "security": [
+   {
+    "icon": "lock",
+    "label": "STEEL DOOR",
+    "word": "steel"
+   },
+   {
+    "icon": "fence",
+    "label": "CONCRETE",
+    "word": "concrete"
+   },
+   {
+    "icon": "alarm",
+    "label": "ALARM",
+    "word": "alarm"
+   }
+  ],
+  "amount": "£14 MILLION",
+  "sentence": "PRISON",
+  "beats": [
+   {
+    "line": "A gang of grandpas broke into a London vault. Then their own car gave them away.",
+    "word": "car",
+    "label": "THE GRANDPA GANG"
+   },
+   {
+    "line": "London, Easter 2015. A gang of older men, one in his seventies, climbed down a lift shaft.",
+    "word": "lift",
+    "label": "THE PLAN"
+   },
+   {
+    "line": "The vault had a heavy steel door, thick concrete walls, and an alarm linked to the police.",
+    "word": "alarm",
+    "label": "LOCKED TIGHT"
+   },
+   {
+    "line": "They drilled right through the concrete wall, and emptied boxes. Around fourteen million pounds.",
+    "word": "fourteen",
+    "label": "GONE"
+   },
+   {
+    "line": "But one of them drove his own car to the job, and cameras on the street saw it.",
+    "word": "cameras",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "Police traced the car to its owner, then bugged it, and heard the gang talking about the job.",
+    "word": "talking",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "Police raided their homes, and most of the gang went to prison.",
+    "word": "prison",
+    "label": "BUSTED"
+   },
+   {
+    "line": "A part of the treasure was never found. Who do you think still has it?",
+    "word": "Who",
+    "label": "STILL MISSING"
+   }
+  ]
+ },
+ {
+  "id": "brinks-mat",
+  "title": "THE WRONG TREASURE",
+  "thumb_words": [
+   "INSIDE",
+   "MAN."
+  ],
+  "money": "£26 MILLION",
+  "yt_title": "Robbers Came for £3 Million in Cash... and Found £26 Million in Gold",
+  "description": "In 1983 robbers broke into the Brink's-Mat warehouse at Heathrow expecting cash and found gold bars worth 26 million pounds. A security guard who helped them was the weak link.",
+  "tags": [
+   "brinks mat robbery",
+   "gold",
+   "heathrow",
+   "true crime",
+   "heist",
+   "one clue case",
+   "shorts",
+   "uk",
+   "cartoon",
+   "crime story"
+  ],
+  "place": "London, UK",
+  "year": "1983",
+  "setting": "vault",
+  "villain": "thief",
+  "crew": 3,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "gold",
+  "clue": "key",
+  "found_items": [
+   "photo"
+  ],
+  "security": [
+   {
+    "icon": "safe",
+    "label": "VAULT",
+    "word": "vault"
+   },
+   {
+    "icon": "lock",
+    "label": "LOCKS",
+    "word": "locks"
+   },
+   {
+    "icon": "guard",
+    "label": "GUARDS",
+    "word": "guards"
+   }
+  ],
+  "amount": "£26 MILLION",
+  "sentence": "PRISON",
+  "beats": [
+   {
+    "line": "Robbers came for three million in cash. They found twenty six million in gold.",
+    "word": "gold",
+    "label": "WRONG TREASURE"
+   },
+   {
+    "line": "London, 1983. A guard at the warehouse near Heathrow airport secretly helped the gang get inside.",
+    "word": "secretly",
+    "label": "INSIDE MAN"
+   },
+   {
+    "line": "The warehouse had a vault, heavy locks, and guards on duty all night.",
+    "word": "guards",
+    "label": "SECURE"
+   },
+   {
+    "line": "Inside the vault they found thousands of gold bars. Twenty six million pounds.",
+    "word": "gold",
+    "label": "JACKPOT"
+   },
+   {
+    "line": "But the robbers knew too much about the building, and police asked who had told them.",
+    "word": "told",
+    "label": "TOO MUCH"
+   },
+   {
+    "line": "Detectives looked at every guard. One had family ties to a robber, and soon he talked.",
+    "word": "talked",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "His statement led police to the gang, and two of them got twenty five years.",
+    "word": "twenty",
+    "label": "PRISON"
+   },
+   {
+    "line": "Much of the gold was melted and never found. Where do you think it went?",
+    "word": "Where",
+    "label": "NEVER FOUND"
+   }
+  ]
+ },
+ {
+  "id": "graff-2009",
+  "title": "THE MASK HEIST",
+  "thumb_words": [
+   "ONE",
+   "PHONE."
+  ],
+  "money": "£40 MILLION",
+  "yt_title": "They Changed Their Faces With Movie Makeup... Then Dropped a Phone",
+  "description": "In 2009 two robbers wearing professional prosthetic makeup stole jewels worth about 40 million pounds from Graff in London. A phone dropped during the getaway helped police find the gang.",
+  "tags": [
+   "graff diamonds heist",
+   "london",
+   "true crime",
+   "heist",
+   "jewels",
+   "one clue case",
+   "shorts",
+   "disguise",
+   "cartoon",
+   "crime story"
+  ],
+  "place": "London, UK",
+  "year": "2009",
+  "setting": "shop",
+  "villain": "suit",
+  "crew": 2,
+  "disguise": true,
+  "finder": "detective",
+  "loot": "jewels",
+  "clue": "phone",
+  "found_items": [
+   "card"
+  ],
+  "security": [
+   {
+    "icon": "camera",
+    "label": "CAMERAS",
+    "word": "cameras"
+   },
+   {
+    "icon": "guard",
+    "label": "GUARD",
+    "word": "guard"
+   },
+   {
+    "icon": "lock",
+    "label": "LOCKED DOOR",
+    "word": "locked"
+   }
+  ],
+  "amount": "£40 MILLION",
+  "sentence": "23 YEARS",
+  "beats": [
+   {
+    "line": "They wore movie makeup so no camera could know their faces. Then one dropped a phone.",
+    "word": "phone",
+    "label": "PERFECT DISGUISE"
+   },
+   {
+    "line": "London, 2009. A makeup artist changed their faces for a music video, or so they told him.",
+    "word": "makeup",
+    "label": "FAKE FACES"
+   },
+   {
+    "line": "The jewellery shop had cameras, a guard at the door, and locked showcases.",
+    "word": "locked",
+    "label": "SECURE"
+   },
+   {
+    "line": "In minutes they took forty three pieces of jewellery. Around forty million pounds.",
+    "word": "forty",
+    "label": "GONE"
+   },
+   {
+    "line": "But in the getaway, as they switched cars, one of them dropped his mobile phone.",
+    "word": "dropped",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "Police found the phone, and the numbers inside led them to the rest of the gang.",
+    "word": "phone",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "The gang were arrested, and the longest sentence was twenty three years.",
+    "word": "arrested",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "The jewels were never found. Where would you look first?",
+    "word": "Where",
+    "label": "NEVER FOUND"
+   }
+  ]
+ },
+ {
+  "id": "facebook-burglar",
+  "title": "THE FACEBOOK BURGLAR",
+  "thumb_words": [
+   "STILL",
+   "LOGGED."
+  ],
+  "money": "2 RINGS",
+  "yt_title": "A Burglar Checked His Facebook During the Robbery... and Forgot to Log Out",
+  "description": "In 2009 in West Virginia, a burglar used the victim's computer to check his own Facebook during a break in, and left it logged in.",
+  "tags": [
+   "facebook burglar",
+   "funny crime",
+   "true crime",
+   "burglary",
+   "one clue case",
+   "shorts",
+   "social media",
+   "cartoon",
+   "dumb criminals",
+   "usa"
+  ],
+  "place": "West Virginia, USA",
+  "year": "2009",
+  "setting": "house",
+  "villain": "thief",
+  "crew": 1,
+  "disguise": false,
+  "finder": "suit",
+  "loot": "jewels",
+  "clue": "laptop",
+  "found_items": [],
+  "security": [
+   {
+    "icon": "lock",
+    "label": "LOCKED DOOR",
+    "word": "locked"
+   },
+   {
+    "icon": "alarm",
+    "label": "NEIGHBORS",
+    "word": "neighbors"
+   },
+   {
+    "icon": "dog",
+    "label": "EMPTY HOUSE",
+    "word": "empty"
+   }
+  ],
+  "amount": "2 DIAMOND RINGS",
+  "sentence": "ARRESTED",
+  "beats": [
+   {
+    "line": "A burglar broke into a house, and then checked his Facebook. Big mistake.",
+    "word": "Facebook",
+    "label": "BREAK IN"
+   },
+   {
+    "line": "West Virginia, 2009. A man broke into a home while the owner was out.",
+    "word": "broke",
+    "label": "BREAK IN"
+   },
+   {
+    "line": "The house was locked and empty, and the neighbors saw nothing.",
+    "word": "neighbors",
+    "label": "NO WITNESS"
+   },
+   {
+    "line": "He grabbed two diamond rings. Easy job.",
+    "word": "rings",
+    "label": "STOLEN"
+   },
+   {
+    "line": "But first, he sat at the owner's computer, logged into his own Facebook, and walked away.",
+    "word": "logged",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "The owner came home, and found the stranger's Facebook page still open on screen.",
+    "word": "Facebook",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "Police knew exactly who to look for, and he was arrested soon after.",
+    "word": "arrested",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "Easiest case ever. What is the dumbest crime mistake you know?",
+    "word": "What",
+    "label": "COMMENT IT"
+   }
+  ]
+ },
+ {
+  "id": "lottery-tipton",
+  "title": "THE LOTTERY INSIDER",
+  "thumb_words": [
+   "ONE",
+   "VIDEO."
+  ],
+  "money": "$16.5 MILLION",
+  "yt_title": "He Rigged the Lottery From the Inside... Then a Store Camera Filmed Him",
+  "description": "Eddie Tipton, a lottery security worker, secretly rigged the number system. A store camera filmed him buying a 16.5 million dollar winning ticket.",
+  "tags": [
+   "lottery fraud",
+   "eddie tipton",
+   "true crime",
+   "fraud",
+   "one clue case",
+   "shorts",
+   "lottery",
+   "cartoon",
+   "crime story",
+   "usa"
+  ],
+  "place": "Iowa, USA",
+  "year": "2010",
+  "setting": "shop",
+  "villain": "suit",
+  "crew": 1,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "cash",
+  "clue": "cctv",
+  "found_items": [
+   "ticket"
+  ],
+  "security": [
+   {
+    "icon": "password",
+    "label": "CODE",
+    "word": "code"
+   },
+   {
+    "icon": "lock",
+    "label": "SEALED ROOM",
+    "word": "sealed"
+   },
+   {
+    "icon": "sensor",
+    "label": "AUDITS",
+    "word": "audits"
+   }
+  ],
+  "amount": "$16.5 MILLION",
+  "sentence": "25 YEARS",
+  "beats": [
+   {
+    "line": "He found a way to win the lottery every time. A store camera ruined it.",
+    "word": "camera",
+    "label": "RIGGED LOTTERY"
+   },
+   {
+    "line": "Eddie Tipton worked in lottery security. His job was to keep the draws fair.",
+    "word": "fair",
+    "label": "INSIDE MAN"
+   },
+   {
+    "line": "The number computers were in a sealed room, with secret code and audits.",
+    "word": "audits",
+    "label": "SAFE"
+   },
+   {
+    "line": "He hid code so he knew the numbers on certain days. One ticket was worth sixteen million dollars.",
+    "word": "sixteen",
+    "label": "JACKPOT"
+   },
+   {
+    "line": "But he bought that winning ticket himself, at a gas station, in front of a camera.",
+    "word": "camera",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "Years later, the lottery shared the video. People recognized his face and voice.",
+    "word": "video",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "Investigators found his hidden code. He was sentenced to twenty five years.",
+    "word": "sentenced",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "He won more jackpots before he was caught. How many do you think?",
+    "word": "How",
+    "label": "HOW MANY"
+   }
+  ]
+ },
+ {
+  "id": "maple-leaf",
+  "title": "THE GOLD COIN HEIST",
+  "thumb_words": [
+   "GOLD",
+   "DUST."
+  ],
+  "money": "€3.75 MILLION",
+  "yt_title": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Everywhere",
+  "description": "In 2017 thieves stole the Big Maple Leaf, a 100 kilogram gold coin, from the Bode Museum in Berlin. Traces of gold dust helped convict them.",
+  "tags": [
+   "big maple leaf",
+   "gold coin heist",
+   "berlin",
+   "museum heist",
+   "true crime",
+   "one clue case",
+   "shorts",
+   "gold",
+   "cartoon",
+   "germany"
+  ],
+  "place": "Berlin, Germany",
+  "year": "2017",
+  "setting": "museum",
+  "villain": "thief",
+  "crew": 3,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "gold",
+  "clue": "coin",
+  "found_items": [
+   "glove"
+  ],
+  "security": [
+   {
+    "icon": "alarm",
+    "label": "ALARM",
+    "word": "alarm"
+   },
+   {
+    "icon": "lock",
+    "label": "GLASS CASE",
+    "word": "glass"
+   },
+   {
+    "icon": "guard",
+    "label": "GUARDS",
+    "word": "guards"
+   }
+  ],
+  "amount": "€3.75 MILLION",
+  "sentence": "PRISON",
+  "beats": [
+   {
+    "line": "They stole a gold coin as heavy as a person. Then gold dust gave them away.",
+    "word": "dust",
+    "label": "100 KG GOLD COIN"
+   },
+   {
+    "line": "Berlin, 2017. One of the thieves worked as a guard at the museum, and knew the way in.",
+    "word": "guard",
+    "label": "INSIDE MAN"
+   },
+   {
+    "line": "The coin weighed one hundred kilos, inside bulletproof glass, in a museum with an alarm.",
+    "word": "alarm",
+    "label": "TOO HEAVY"
+   },
+   {
+    "line": "At night they climbed in through a window, and rolled the coin out in a wheelbarrow.",
+    "word": "wheelbarrow",
+    "label": "GONE"
+   },
+   {
+    "line": "But cutting gold leaves tiny pieces behind, on clothes, cars, and gloves.",
+    "word": "gloves",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "Police found tiny bits of the same rare gold on the suspects' things.",
+    "word": "gold",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "The court matched the gold, and the thieves were sent to prison.",
+    "word": "prison",
+    "label": "GUILTY"
+   },
+   {
+    "line": "The coin was never found, probably cut and sold. Would you have melted it?",
+    "word": "melted",
+    "label": "NEVER FOUND"
+   }
+  ]
+ },
+ {
+  "id": "fortaleza-tunnel",
+  "title": "THE TUNNEL HEIST",
+  "thumb_words": [
+   "TOO",
+   "RICH."
+  ],
+  "money": "$70 MILLION",
+  "yt_title": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash",
+  "description": "In 2005 a gang in Fortaleza, Brazil dug a tunnel from a fake landscaping shop into the central bank vault. Buying cars with cash the next day drew police to them.",
+  "tags": [
+   "banco central heist",
+   "fortaleza",
+   "brazil",
+   "tunnel heist",
+   "true crime",
+   "one clue case",
+   "shorts",
+   "bank robbery",
+   "cartoon",
+   "crime story"
+  ],
+  "place": "Fortaleza, Brazil",
+  "year": "2005",
+  "setting": "bank",
+  "villain": "thief",
+  "crew": 3,
+  "disguise": true,
+  "finder": "detective",
+  "loot": "cash",
+  "clue": "receipt",
+  "found_items": [
+   "plate"
+  ],
+  "security": [
+   {
+    "icon": "safe",
+    "label": "VAULT",
+    "word": "vault"
+   },
+   {
+    "icon": "alarm",
+    "label": "SENSORS",
+    "word": "sensors"
+   },
+   {
+    "icon": "fence",
+    "label": "CONCRETE",
+    "word": "concrete"
+   }
+  ],
+  "amount": "$70 MILLION",
+  "sentence": "ARRESTED",
+  "beats": [
+   {
+    "line": "They dug into a bank and took seventy million. Then they went car shopping.",
+    "word": "shopping",
+    "label": "BANK TUNNEL"
+   },
+   {
+    "line": "Brazil, 2005. The gang rented a house nearby and pretended to run a garden shop.",
+    "word": "garden",
+    "label": "FAKE SHOP"
+   },
+   {
+    "line": "Under the street sat the central bank vault, with concrete walls and sensors.",
+    "word": "sensors",
+    "label": "UNDERGROUND"
+   },
+   {
+    "line": "For three months they dug a long tunnel, and over one weekend took about seventy million dollars.",
+    "word": "seventy",
+    "label": "GONE"
+   },
+   {
+    "line": "Days later, some of them paid for a pile of cars with cash.",
+    "word": "cash",
+    "label": "MISTAKE"
+   },
+   {
+    "line": "Police stopped a truck carrying the new cars, and found money hidden inside.",
+    "word": "money",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "That led to the gang, and many of them were arrested.",
+    "word": "arrested",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "Most of the cash was never recovered. Where would you hide that much?",
+    "word": "Where",
+    "label": "STILL MISSING"
+   }
+  ]
+ },
+ {
+  "id": "theranos",
+  "title": "THE ONE DROP LIE",
+  "thumb_words": [
+   "ONE",
+   "DROP."
+  ],
+  "money": "$9 BILLION",
+  "yt_title": "She Said One Drop of Blood Could Run Hundreds of Tests... It Could Not",
+  "description": "Theranos founder Elizabeth Holmes said her machine could run many tests from one drop of blood. A young employee and a journalist exposed the truth.",
+  "tags": [
+   "theranos",
+   "elizabeth holmes",
+   "fraud",
+   "silicon valley",
+   "true crime",
+   "one clue case",
+   "shorts",
+   "startup",
+   "cartoon",
+   "scam"
+  ],
+  "place": "Palo Alto, USA",
+  "year": "2015",
+  "setting": "office",
+  "villain": "suit",
+  "crew": 1,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "cash",
+  "clue": "letter",
+  "found_items": [
+   "data"
+  ],
+  "security": [
+   {
+    "icon": "lock",
+    "label": "SECRETS",
+    "word": "secrets"
+   },
+   {
+    "icon": "guard",
+    "label": "LAWYERS",
+    "word": "lawyers"
+   },
+   {
+    "icon": "password",
+    "label": "NDA",
+    "word": "contracts"
+   }
+  ],
+  "amount": "$9 BILLION",
+  "sentence": "11 YEARS",
+  "beats": [
+   {
+    "line": "She built a nine billion dollar company on one promise. One drop of blood. It was a lie.",
+    "word": "drop",
+    "label": "ONE DROP"
+   },
+   {
+    "line": "Silicon Valley. Elizabeth Holmes said her machine could test for many diseases from a finger prick.",
+    "word": "finger",
+    "label": "THE PROMISE"
+   },
+   {
+    "line": "The company kept everything hidden, with secrets, tough contracts, and lawyers.",
+    "word": "lawyers",
+    "label": "NO ONE KNEW"
+   },
+   {
+    "line": "Investors poured in money. On paper, the company was worth nine billion dollars.",
+    "word": "billion",
+    "label": "WORTH BILLIONS"
+   },
+   {
+    "line": "But the machine did not work, and many tests were run on normal lab machines.",
+    "word": "machine",
+    "label": "THE LIE"
+   },
+   {
+    "line": "A young employee spoke up, and a journalist wrote the story in 2015.",
+    "word": "story",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "The company collapsed. Holmes was sentenced to over eleven years in prison.",
+    "word": "prison",
+    "label": "CONVICTED"
+   },
+   {
+    "line": "Smart investors believed her for years. Would you have believed it?",
+    "word": "believed",
+    "label": "WOULD YOU?"
+   }
+  ]
+ },
+ {
+  "id": "bitfinex",
+  "title": "THE BITCOIN COUPLE",
+  "thumb_words": [
+   "FOLLOW",
+   "COINS."
+  ],
+  "money": "$4.5 BILLION",
+  "yt_title": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin Leaves a Trail",
+  "description": "Bitcoin stolen in the 2016 Bitfinex hack was traced years later to a New York couple. Investigators followed the coins on the public blockchain.",
+  "tags": [
+   "bitfinex hack",
+   "bitcoin",
+   "crypto crime",
+   "true crime",
+   "money laundering",
+   "one clue case",
+   "shorts",
+   "hacker",
+   "cartoon",
+   "new york"
+  ],
+  "place": "New York, USA",
+  "year": "2022",
+  "setting": "online",
+  "villain": "suit",
+  "crew": 2,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "crypto",
+  "clue": "card",
+  "found_items": [
+   "laptop"
+  ],
+  "security": [
+   {
+    "icon": "password",
+    "label": "FAKE NAMES",
+    "word": "names"
+   },
+   {
+    "icon": "lock",
+    "label": "MANY WALLETS",
+    "word": "wallets"
+   },
+   {
+    "icon": "sensor",
+    "label": "MIXERS",
+    "word": "mixers"
+   }
+  ],
+  "amount": "$4.5 BILLION",
+  "sentence": "ARRESTED",
+  "beats": [
+   {
+    "line": "A couple held billions in stolen bitcoin. But bitcoin never forgets.",
+    "word": "forgets",
+    "label": "STOLEN BITCOIN"
+   },
+   {
+    "line": "In 2016, a hacker stole about one hundred twenty thousand bitcoin from an exchange.",
+    "word": "hacker",
+    "label": "THE HACK"
+   },
+   {
+    "line": "Years later, the coins were moved slowly, through mixers, many wallets, and fake names.",
+    "word": "names",
+    "label": "HIDDEN"
+   },
+   {
+    "line": "By 2022, those coins were worth about four and a half billion dollars.",
+    "word": "billion",
+    "label": "BILLIONS"
+   },
+   {
+    "line": "But every bitcoin move stays on a public record, forever.",
+    "word": "forever",
+    "label": "THE TRAIL"
+   },
+   {
+    "line": "Investigators followed the coins, step by step, to accounts linked to a New York couple.",
+    "word": "couple",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "Both were arrested. The husband admitted to the hack, and got five years.",
+    "word": "arrested",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "Police recovered billions in bitcoin. Is crypto really anonymous?",
+    "word": "anonymous",
+    "label": "NOT ANONYMOUS"
+   }
+  ]
+ },
+ {
+  "id": "banco-rio",
+  "title": "THE NOTE HEIST",
+  "thumb_words": [
+   "NO",
+   "WEAPONS."
+  ],
+  "money": "MILLIONS",
+  "yt_title": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then Someone Talked",
+  "description": "In 2006 robbers took hostages with toy guns at a Banco Rio branch near Buenos Aires, emptied safe deposit boxes, and escaped through a tunnel to a storm drain.",
+  "tags": [
+   "banco rio robbery",
+   "argentina",
+   "tunnel heist",
+   "true crime",
+   "bank robbery",
+   "one clue case",
+   "shorts",
+   "heist",
+   "cartoon",
+   "buenos aires"
+  ],
+  "place": "Buenos Aires, Argentina",
+  "year": "2006",
+  "setting": "bank",
+  "villain": "thief",
+  "crew": 3,
+  "disguise": false,
+  "finder": "detective",
+  "loot": "cash",
+  "clue": "phone",
+  "found_items": [
+   "letter"
+  ],
+  "security": [
+   {
+    "icon": "safe",
+    "label": "VAULT",
+    "word": "vault"
+   },
+   {
+    "icon": "alarm",
+    "label": "POLICE",
+    "word": "police"
+   },
+   {
+    "icon": "lock",
+    "label": "SAFE BOXES",
+    "word": "boxes"
+   }
+  ],
+  "amount": "MILLIONS",
+  "sentence": "ARRESTED",
+  "beats": [
+   {
+    "line": "They robbed a bank with toy guns, and escaped by boat. Then someone talked.",
+    "word": "talked",
+    "label": "TOY GUN HEIST"
+   },
+   {
+    "line": "Argentina, 2006. A gang walked into a bank, and took everyone inside hostage.",
+    "word": "hostage",
+    "label": "HOSTAGES"
+   },
+   {
+    "line": "Hundreds of police surrounded the bank. The vault and safe boxes were locked behind them.",
+    "word": "police",
+    "label": "SURROUNDED"
+   },
+   {
+    "line": "While police waited outside, they opened boxes, and slipped away through a tunnel on a rubber boat.",
+    "word": "boat",
+    "label": "VANISHED"
+   },
+   {
+    "line": "They left a note. No weapons and no hate, it is only money.",
+    "word": "note",
+    "label": "THE NOTE"
+   },
+   {
+    "line": "Months later, the wife of one of the robbers told police who they were.",
+    "word": "wife",
+    "label": "THE CLUE"
+   },
+   {
+    "line": "The gang was found, and most of them were arrested.",
+    "word": "arrested",
+    "label": "CAUGHT"
+   },
+   {
+    "line": "Their guns were toys, and nobody got hurt. Was it the perfect plan?",
+    "word": "perfect",
+    "label": "PERFECT PLAN?"
+   }
+  ]
+ }
+]

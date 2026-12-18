@@ -1,0 +1,8 @@
+{
+ "slots_utc": [15, 22],
+ "slot_hours": 4,
+ "queue": 2,
+ "voice": "bm_george",
+ "voice_speed": 1.12,
+ "max_speech": 52
+}

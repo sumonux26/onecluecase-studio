@@ -1,0 +1,7 @@
+requests
+numpy<2.3
+soundfile
+cairocffi
+kokoro-onnx
+pillow
+scipy

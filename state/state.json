@@ -129,7 +129,7 @@
    "fb_vid": "1533906415254318"
   },
   "20261218205119": {
-   "stage": "preview",
+   "stage": "done",
    "topic": "They Pulled Off the Great Train Robbery... Then Played Monopoly With the Money",
    "ready": "train-1963",
    "created": "2026-12-18T20:51:19.025747+00:00",
@@ -242,12 +242,129 @@
    "duration": 45.8,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218205119.mp4",
    "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218205119_thumb.jpg",
-   "tg_msg": 9
+   "tg_msg": 9,
+   "posted": {
+    "youtube": "D191bBOx78I",
+    "facebook": "992722937008772"
+   },
+   "fb_vid": "992722937008772"
+  },
+  "20261219112501": {
+   "stage": "approved",
+   "topic": "A Worker Walked Out With the Mona Lisa... Then One Letter Gave Him Away",
+   "ready": "mona-lisa-1911",
+   "created": "2026-12-19T11:25:01.182776+00:00",
+   "script": {
+    "id": "mona-lisa-1911",
+    "title": "THE MONA LISA THIEF",
+    "thumb_words": [
+     "ONE",
+     "LETTER."
+    ],
+    "money": "PRICELESS",
+    "yt_title": "A Worker Walked Out With the Mona Lisa... Then One Letter Gave Him Away",
+    "description": "In 1911 the Mona Lisa vanished from the Louvre. Two years later the thief, a former Louvre worker, wrote to an art dealer in Florence offering to sell it.",
+    "tags": [
+     "mona lisa theft",
+     "louvre",
+     "art heist",
+     "true crime",
+     "one clue case",
+     "shorts",
+     "history",
+     "paris",
+     "cartoon",
+     "crime story"
+    ],
+    "place": "Paris, France",
+    "year": "1911",
+    "setting": "museum",
+    "villain": "suit",
+    "crew": 1,
+    "disguise": true,
+    "finder": "suit",
+    "loot": "painting",
+    "clue": "letter",
+    "found_items": [
+     "photo"
+    ],
+    "security": [
+     {
+      "icon": "guard",
+      "label": "GUARDS",
+      "word": "guards"
+     },
+     {
+      "icon": "lock",
+      "label": "GLASS CASE",
+      "word": "glass"
+     },
+     {
+      "icon": "fence",
+      "label": "FRAME",
+      "word": "frame"
+     }
+    ],
+    "amount": "PRICELESS",
+    "sentence": "ARRESTED",
+    "beats": [
+     {
+      "line": "The most famous painting in the world vanished. One letter brought it home.",
+      "word": "letter",
+      "label": "THE MONA LISA"
+     },
+     {
+      "line": "Paris, 1911. A man who once worked at the Louvre slipped inside, dressed in a white worker smock.",
+      "word": "smock",
+      "label": "INSIDE MAN"
+     },
+     {
+      "line": "The Mona Lisa hung on the wall with guards nearby, behind a glass case he had helped to build.",
+      "word": "glass",
+      "label": "PROTECTED"
+     },
+     {
+      "line": "Early on a Monday, the museum was closed. He took it off the wall, and walked out with it under his smock.",
+      "word": "walked",
+      "label": "GONE"
+     },
+     {
+      "line": "Two years later, he wrote to an art dealer in Florence, and offered to sell it.",
+      "word": "wrote",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "The dealer agreed to meet. In a hotel room, the thief opened a trunk, and there it was.",
+      "word": "trunk",
+      "label": "FOUND IT"
+     },
+     {
+      "line": "The dealer called the police, and the thief was arrested that same day.",
+      "word": "arrested",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "Before the theft, few people knew this painting. After it, everyone did. Was the theft what made it famous?",
+      "word": "famous",
+      "label": "WORLD FAMOUS"
+     }
+    ],
+    "topic": "A Worker Walked Out With the Mona Lisa... Then One Letter Gave Him Away",
+    "number": 3
+   },
+   "script_model": "hand-written",
+   "number": 3,
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219112501/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219112501/thumb.jpg",
+   "duration": 46.3,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219112501.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219112501_thumb.jpg"
   }
  },
  "used_topics": [
   "antwerp-2003",
-  "train-1963"
+  "train-1963",
+  "mona-lisa-1911"
  ],
  "posted": [
   {
@@ -257,9 +374,17 @@
    "at": "2026-12-19T11:13:47.000926+00:00",
    "youtube": "k6WSKmDzhsw",
    "facebook": "1533906415254318"
+  },
+  {
+   "id": "20261218205119",
+   "topic": "They Pulled Off the Great Train Robbery... Then Played Monopoly With the Money",
+   "title": "They Pulled Off the Great Train Robbery... Then Played Monopoly With the Money",
+   "at": "2026-12-19T11:25:00.664502+00:00",
+   "youtube": "D191bBOx78I",
+   "facebook": "992722937008772"
   }
  ],
  "paused": false,
- "case_no": 1,
- "last_post_at": "2026-12-19T11:13:47.000910+00:00"
+ "case_no": 2,
+ "last_post_at": "2026-12-19T11:24:59.982058+00:00"
 }

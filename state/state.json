@@ -366,7 +366,7 @@
    "fb_vid": "1170409029284110"
   },
   "20261219180104": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "He Ran a Billion Dollar Dark Web Market... Then Posted His Own Gmail",
    "ready": "silk-road-gmail",
    "created": "2026-12-19T18:01:04.213270+00:00",
@@ -474,14 +474,131 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219180104/thumb.jpg",
    "duration": 47.4,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219180104.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219180104_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219180104_thumb.jpg",
+   "posted": {
+    "youtube": "OkVEFEPsBOI",
+    "facebook": "1548555447160667"
+   },
+   "fb_vid": "1548555447160667"
+  },
+  "20261219181420": {
+   "stage": "approved",
+   "topic": "Hackers Tried to Steal $951 Million... A Spelling Mistake Stopped Them",
+   "ready": "bangladesh-bank",
+   "created": "2026-12-19T18:14:20.585372+00:00",
+   "script": {
+    "id": "bangladesh-bank",
+    "title": "THE TYPO HEIST",
+    "thumb_words": [
+     "ONE",
+     "TYPO."
+    ],
+    "money": "$951 MILLION",
+    "yt_title": "Hackers Tried to Steal $951 Million... A Spelling Mistake Stopped Them",
+    "description": "In 2016 hackers used the SWIFT network to try to move 951 million dollars from Bangladesh Bank's account in New York. A misspelled word stopped most of it.",
+    "tags": [
+     "bangladesh bank heist",
+     "cyber heist",
+     "swift",
+     "hackers",
+     "true crime",
+     "one clue case",
+     "shorts",
+     "typo",
+     "cartoon",
+     "bank robbery"
+    ],
+    "place": "Dhaka, Bangladesh",
+    "year": "2016",
+    "setting": "online",
+    "villain": "thief",
+    "crew": 2,
+    "disguise": false,
+    "finder": "suit",
+    "loot": "cash",
+    "clue": "letter",
+    "found_items": [
+     "laptop"
+    ],
+    "security": [
+     {
+      "icon": "password",
+      "label": "SWIFT",
+      "word": "SWIFT"
+     },
+     {
+      "icon": "lock",
+      "label": "NY FED",
+      "word": "Fed"
+     },
+     {
+      "icon": "alarm",
+      "label": "CHECKS",
+      "word": "checks"
+     }
+    ],
+    "amount": "$951 MILLION",
+    "sentence": "",
+    "beats": [
+     {
+      "line": "Hackers tried to steal almost a billion dollars from a bank. A typo stopped them.",
+      "word": "typo",
+      "label": "CYBER HEIST"
+     },
+     {
+      "line": "Bangladesh, 2016. Hackers broke into the central bank computers, and waited quietly for months.",
+      "word": "waited",
+      "label": "HIDDEN"
+     },
+     {
+      "line": "Their target was the bank's money in New York, guarded by the SWIFT system and the US Fed, and many checks.",
+      "word": "checks",
+      "label": "SECURE"
+     },
+     {
+      "line": "Over one weekend, they sent dozens of payment orders. Nine hundred fifty one million dollars.",
+      "word": "million",
+      "label": "SENT"
+     },
+     {
+      "line": "But in one order, they spelled foundation wrong. They typed fandation.",
+      "word": "fandation",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "A bank checking the payment noticed the strange spelling, and asked questions.",
+      "word": "spelling",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "Most of the orders were stopped. Around eighty one million still got away.",
+      "word": "stopped",
+      "label": "BLOCKED"
+     },
+     {
+      "line": "One letter saved hundreds of millions. Do you check your spelling now?",
+      "word": "spelling",
+      "label": "ONE LETTER"
+     }
+    ],
+    "topic": "Hackers Tried to Steal $951 Million... A Spelling Mistake Stopped Them",
+    "number": 5
+   },
+   "script_model": "hand-written",
+   "number": 5,
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219181420/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219181420/thumb.jpg",
+   "duration": 44.5,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219181420.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219181420_thumb.jpg"
   }
  },
  "used_topics": [
   "antwerp-2003",
   "train-1963",
   "mona-lisa-1911",
-  "silk-road-gmail"
+  "silk-road-gmail",
+  "bangladesh-bank"
  ],
  "posted": [
   {
@@ -507,10 +624,18 @@
    "at": "2026-12-19T11:37:45.192173+00:00",
    "youtube": "CLebjYndt3g",
    "facebook": "1170409029284110"
+  },
+  {
+   "id": "20261219180104",
+   "topic": "He Ran a Billion Dollar Dark Web Market... Then Posted His Own Gmail",
+   "title": "He Ran a Billion Dollar Dark Web Market... Then Posted His Own Gmail",
+   "at": "2026-12-19T18:14:20.135237+00:00",
+   "youtube": "OkVEFEPsBOI",
+   "facebook": "1548555447160667"
   }
  ],
  "paused": false,
- "case_no": 3,
- "last_post_at": "2026-12-19T11:37:45.192157+00:00",
+ "case_no": 4,
+ "last_post_at": "2026-12-19T18:14:20.135221+00:00",
  "fb_resched_done": true
 }

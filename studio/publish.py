@@ -4,6 +4,9 @@ import urllib3.util.connection as _uc
 _uc.allowed_gai_family = lambda: socket.AF_INET  # force IPv4: big uploads to Facebook stall over the runner's IPv6 path
 
 # ------------------------------------------------------------------ YouTube
+FB_HOLD_DAYS = int(os.environ.get('FB_HOLD_DAYS', '10'))   # draft mode: Facebook posts are scheduled this many days ahead
+def fb_hold_ts(): return int(time.time()) + FB_HOLD_DAYS * 86400
+
 def yt_token():
     r = requests.post('https://oauth2.googleapis.com/token', data={
         'client_id': os.environ['YT_CLIENT_ID'].strip(), 'client_secret': os.environ['YT_CLIENT_SECRET'].strip(),
@@ -125,7 +128,7 @@ def fb_reel(path, description, memo=None, draft=False):
     if memo is not None and memo.get('fb_vid'):
         s = fb_reel_status(memo['fb_vid'])
         print('FB earlier reel', memo['fb_vid'], 'status', s, flush=True)
-        if s in ('complete', 'in_progress', 'ready', 'published'): return memo['fb_vid']
+        if s in ('complete', 'in_progress', 'ready', 'published', 'scheduled'): return memo['fb_vid']
     r = requests.post(f'{GRAPH}/{pid}/video_reels', data={'upload_phase': 'start', 'access_token': tok}, timeout=60)
     if r.status_code != 200: raise RuntimeError(f'FB reel start {r.status_code}: ' + r.text[:400])
     vid = r.json()['video_id']
@@ -144,11 +147,24 @@ def fb_reel(path, description, memo=None, draft=False):
     if u.status_code != 200: raise RuntimeError(f'FB reel upload {u.status_code}: ' + u.text[:400])
     try:
         fin = requests.post(f'{GRAPH}/{pid}/video_reels', data={'access_token': tok, 'video_id': vid, 'upload_phase': 'finish',
-                                                             'video_state': 'DRAFT' if draft else 'PUBLISHED', 'description': description[:2000]}, timeout=180)
+                                                             **({'video_state': 'SCHEDULED', 'scheduled_publish_time': fb_hold_ts()} if draft else {'video_state': 'PUBLISHED'}), 'description': description[:2000]}, timeout=180)
     except requests.RequestException as e:   # the post may still go through: check before calling it a failure
         time.sleep(20); s = fb_reel_status(vid)
-        if s in ('complete', 'in_progress', 'ready', 'published'): return vid
+        if s in ('complete', 'in_progress', 'ready', 'published', 'scheduled'): return vid
         raise RuntimeError(f'FB reel finish timeout, status {s}')
     if fin.status_code != 200: raise RuntimeError(f'FB reel finish {fin.status_code}: ' + fin.text[:400])
     return vid
 
+
+def fb_schedule(vid, ts):
+    """move an existing Facebook draft reel/video to 'scheduled' at unix time ts; returns '' on success, else the error"""
+    pid, tok = os.environ['FB_PAGE_ID'], os.environ['FB_PAGE_TOKEN']; errs = []
+    tries = ((f'{GRAPH}/{pid}/video_reels', {'upload_phase': 'finish', 'video_id': vid, 'video_state': 'SCHEDULED', 'scheduled_publish_time': ts}),
+             (f'{GRAPH}/{vid}', {'published': 'false', 'scheduled_publish_time': ts}))
+    for url, data in tries:
+        try:
+            r = requests.post(url, data={'access_token': tok, **data}, timeout=60)
+            if r.status_code == 200 and 'error' not in r.text: return ''
+            errs.append(f'{r.status_code} {r.text[:160]}')
+        except Exception as e: errs.append(str(e)[:160])
+    return ' | '.join(errs)

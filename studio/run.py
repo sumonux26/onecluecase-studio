@@ -12,6 +12,19 @@ TOPICS = json.load(open(os.path.join(ROOT, 'topics.json')))
 EPFILE = os.path.join(ROOT, 'episodes.json')
 READY = {e['id']: e for e in (json.load(open(EPFILE)) if os.path.exists(EPFILE) else [])}
 
+def publish_hold_days(): return int(os.environ.get('FB_HOLD_DAYS', '10'))
+
+def fb_resched_drafts(st):
+    """one time: Facebook drafts made before the 10-day rule become scheduled posts, 3 hours apart"""
+    if not DRAFT or st.get('fb_resched_done'): return
+    old = [p for p in st.get('posted', []) if p.get('facebook') and p.get('at', '') >= '2026-12-19T11:05']
+    base = int(now().timestamp()) + publish_hold_days() * 86400; ok, bad = [], []
+    for k, p in enumerate(old):
+        err = publish.fb_schedule(p['facebook'], base + k * 3 * 3600)
+        (bad if err else ok).append(p.get('title', '')[:45] + (f' -> {err[:120]}' if err else ''))
+    st['fb_resched_done'] = True
+    if old: say(st, f"📅 Facebook drafts -> scheduled ({len(ok)}/{len(old)}), from " + dt.datetime.utcfromtimestamp(base).strftime('%d %b') + ", 3h apart. App: Content → Reels → Scheduled → Publish now" + ('\n⚠️ failed:\n' + '\n'.join(bad) if bad else ''))
+
 def now(): return dt.datetime.now(dt.timezone.utc)
 DRAFT = CFG.get('post_mode', 'draft') == 'draft'   # draft: every finished video goes straight to YouTube (private) and Facebook (draft); the owner publishes by hand
 def bd_day(iso): return (dt.datetime.fromisoformat(iso) + dt.timedelta(hours=6)).date()
@@ -164,7 +177,7 @@ def publish_item(st, iid):
         st['posted'].append({'id': iid, 'topic': it['topic'], 'title': title, 'at': now().isoformat(), **res})
         if DRAFT:
             links = [f"YouTube (private): https://studio.youtube.com/video/{res['youtube']}/edit"] if 'youtube' in res else []
-            if 'facebook' in res: links.append('Facebook: draft in Meta Business Suite (Content → Drafts)')
+            if 'facebook' in res: links.append('Facebook: scheduled ' + (dt.datetime.utcnow() + dt.timedelta(days=publish_hold_days())).strftime('%d %b') + ' (app: Content → Reels → Scheduled → Publish now)')
         else:
             links = [f"YouTube: https://youtu.be/{res['youtube']}"] if 'youtube' in res else []
             if 'facebook' in res: links.append('Facebook ✅')
@@ -243,6 +256,7 @@ def main():
         log('waiting for the owner to send /start in Telegram'); save(st); return
     try:
         if not st['paused'] and DRAFT:
+            fb_resched_drafts(st); save(st)
             for iid in open_items(st, ('preview', 'approved'))[:1]: publish_item(st, iid); save(st)
         if not st['paused']:
             slot = current_slot(); ready = open_items(st, ('approved',))

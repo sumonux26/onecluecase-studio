@@ -3,7 +3,7 @@
  "tg_offset": 480060856,
  "items": {
   "20261218172801": {
-   "stage": "preview",
+   "stage": "done",
    "topic": "Antwerp Diamond Heist 2003: the gang was caught because of a half-eaten salami sandwich dumped in the woods",
    "created": "2026-12-18T17:28:01.664775+00:00",
    "ready": "antwerp-2003",
@@ -121,7 +121,12 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261218172801/thumb.jpg",
    "duration": 50.2,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218172801.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218172801_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261218172801_thumb.jpg",
+   "posted": {
+    "youtube": "k6WSKmDzhsw",
+    "facebook": "1533906415254318"
+   },
+   "fb_vid": "1533906415254318"
   },
   "20261218205119": {
    "stage": "preview",
@@ -244,7 +249,17 @@
   "antwerp-2003",
   "train-1963"
  ],
- "posted": [],
+ "posted": [
+  {
+   "id": "20261218172801",
+   "topic": "Antwerp Diamond Heist 2003: the gang was caught because of a half-eaten salami sandwich dumped in the woods",
+   "title": "They Robbed the World's Safest Vault... Then a Sandwich Got Them Caught",
+   "at": "2026-12-19T11:13:47.000926+00:00",
+   "youtube": "k6WSKmDzhsw",
+   "facebook": "1533906415254318"
+  }
+ ],
  "paused": false,
- "case_no": 0
+ "case_no": 1,
+ "last_post_at": "2026-12-19T11:13:47.000910+00:00"
 }

@@ -119,7 +119,7 @@ def fb_reel_status(vid):
     st = r.json().get('status', {})
     return (st.get('publishing_phase') or {}).get('status') or st.get('video_status')
 
-def fb_reel(path, description, memo=None):
+def fb_reel(path, description, memo=None, draft=False):
     """memo (a dict kept in state) remembers the started reel, so a retry never posts the same video twice"""
     pid, tok = page_id(), os.environ['FB_PAGE_TOKEN']
     if memo is not None and memo.get('fb_vid'):
@@ -144,7 +144,7 @@ def fb_reel(path, description, memo=None):
     if u.status_code != 200: raise RuntimeError(f'FB reel upload {u.status_code}: ' + u.text[:400])
     try:
         fin = requests.post(f'{GRAPH}/{pid}/video_reels', data={'access_token': tok, 'video_id': vid, 'upload_phase': 'finish',
-                                                             'video_state': 'PUBLISHED', 'description': description[:2000]}, timeout=180)
+                                                             'video_state': 'DRAFT' if draft else 'PUBLISHED', 'description': description[:2000]}, timeout=180)
     except requests.RequestException as e:   # the post may still go through: check before calling it a failure
         time.sleep(20); s = fb_reel_status(vid)
         if s in ('complete', 'in_progress', 'ready', 'published'): return vid

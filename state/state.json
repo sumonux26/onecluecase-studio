@@ -250,7 +250,7 @@
    "fb_vid": "992722937008772"
   },
   "20261219112501": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "A Worker Walked Out With the Mona Lisa... Then One Letter Gave Him Away",
    "ready": "mona-lisa-1911",
    "created": "2026-12-19T11:25:01.182776+00:00",
@@ -358,7 +358,12 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219112501/thumb.jpg",
    "duration": 46.3,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219112501.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219112501_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219112501_thumb.jpg",
+   "posted": {
+    "youtube": "CLebjYndt3g",
+    "facebook": "1170409029284110"
+   },
+   "fb_vid": "1170409029284110"
   }
  },
  "used_topics": [
@@ -382,9 +387,17 @@
    "at": "2026-12-19T11:25:00.664502+00:00",
    "youtube": "D191bBOx78I",
    "facebook": "992722937008772"
+  },
+  {
+   "id": "20261219112501",
+   "topic": "A Worker Walked Out With the Mona Lisa... Then One Letter Gave Him Away",
+   "title": "A Worker Walked Out With the Mona Lisa... Then One Letter Gave Him Away",
+   "at": "2026-12-19T11:37:45.192173+00:00",
+   "youtube": "CLebjYndt3g",
+   "facebook": "1170409029284110"
   }
  ],
  "paused": false,
- "case_no": 2,
- "last_post_at": "2026-12-19T11:24:59.982058+00:00"
+ "case_no": 3,
+ "last_post_at": "2026-12-19T11:37:45.192157+00:00"
 }

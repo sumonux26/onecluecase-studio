@@ -364,12 +364,124 @@
     "facebook": "1170409029284110"
    },
    "fb_vid": "1170409029284110"
+  },
+  "20261219180104": {
+   "stage": "approved",
+   "topic": "He Ran a Billion Dollar Dark Web Market... Then Posted His Own Gmail",
+   "ready": "silk-road-gmail",
+   "created": "2026-12-19T18:01:04.213270+00:00",
+   "script": {
+    "id": "silk-road-gmail",
+    "title": "THE GMAIL MISTAKE",
+    "thumb_words": [
+     "ONE",
+     "EMAIL."
+    ],
+    "money": "$1 BILLION",
+    "yt_title": "He Ran a Billion Dollar Dark Web Market... Then Posted His Own Gmail",
+    "description": "Ross Ulbricht ran the Silk Road market in secret as Dread Pirate Roberts. An investigator found an old forum post where he had used his real Gmail address.",
+    "tags": [
+     "silk road",
+     "dark web",
+     "ross ulbricht",
+     "true crime",
+     "bitcoin",
+     "one clue case",
+     "shorts",
+     "hacker",
+     "cartoon",
+     "crime story"
+    ],
+    "place": "San Francisco, USA",
+    "year": "2013",
+    "setting": "online",
+    "villain": "suit",
+    "crew": 1,
+    "disguise": true,
+    "finder": "detective",
+    "loot": "crypto",
+    "clue": "email",
+    "found_items": [
+     "laptop"
+    ],
+    "security": [
+     {
+      "icon": "password",
+      "label": "TOR",
+      "word": "Tor"
+     },
+     {
+      "icon": "lock",
+      "label": "BITCOIN",
+      "word": "bitcoin"
+     },
+     {
+      "icon": "sensor",
+      "label": "FAKE NAME",
+      "word": "name"
+     }
+    ],
+    "amount": "$1 BILLION",
+    "sentence": "LIFE",
+    "beats": [
+     {
+      "line": "He built a hidden market worth over a billion dollars. Then he forgot one old email.",
+      "word": "email",
+      "label": "DARK WEB BOSS"
+     },
+     {
+      "line": "He called himself Dread Pirate Roberts, and ran the Silk Road site from coffee shops.",
+      "word": "Pirate",
+      "label": "SECRET NAME"
+     },
+     {
+      "line": "Every step was hidden. The Tor network, payments in bitcoin, and a fake name nobody could trace.",
+      "word": "name",
+      "label": "UNTRACEABLE"
+     },
+     {
+      "line": "For over two years, the site sold illegal goods, and over a billion dollars moved through it.",
+      "word": "billion",
+      "label": "BILLIONS"
+     },
+     {
+      "line": "But in the very beginning, he had posted about the site on a forum, and later left his real Gmail there.",
+      "word": "Gmail",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "Years later, a tax investigator searched old forums, and found that one email address.",
+      "word": "email",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "Agents arrested him in a library, with his laptop still open. He was sentenced to life.",
+      "word": "arrested",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "One old post undid years of hiding. Could you stay hidden online forever?",
+      "word": "forever",
+      "label": "NOTHING IS HIDDEN"
+     }
+    ],
+    "topic": "He Ran a Billion Dollar Dark Web Market... Then Posted His Own Gmail",
+    "number": 4
+   },
+   "script_model": "hand-written",
+   "number": 4,
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219180104/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261219180104/thumb.jpg",
+   "duration": 47.4,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219180104.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261219180104_thumb.jpg"
   }
  },
  "used_topics": [
   "antwerp-2003",
   "train-1963",
-  "mona-lisa-1911"
+  "mona-lisa-1911",
+  "silk-road-gmail"
  ],
  "posted": [
   {

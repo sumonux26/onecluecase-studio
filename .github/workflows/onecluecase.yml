@@ -17,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -81,3 +82,6 @@ jobs:
           git config user.email "onecluecase@users.noreply.github.com"
           git add state
           git diff --cached --quiet || (git commit -q -m "progress" && (git push -q || (git pull -q --rebase -X theirs && git push -q) || (sleep 5 && git pull -q --rebase -X theirs && git push -q)))
+      - name: Keep the bot awake (GitHub's own schedule skips runs on new repos)
+        if: always() && !inputs.check
+        run: sleep 600 && gh workflow run onecluecase.yml --ref main -R ${{ github.repository }}

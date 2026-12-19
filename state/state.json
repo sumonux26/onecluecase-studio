@@ -1,6 +1,6 @@
 {
  "tg_chat": 1627057008,
- "tg_offset": 480060856,
+ "tg_offset": 480060857,
  "items": {
   "20261218172801": {
    "stage": "done",
@@ -399,5 +399,6 @@
  ],
  "paused": false,
  "case_no": 3,
- "last_post_at": "2026-12-19T11:37:45.192157+00:00"
+ "last_post_at": "2026-12-19T11:37:45.192157+00:00",
+ "fb_resched_done": true
 }

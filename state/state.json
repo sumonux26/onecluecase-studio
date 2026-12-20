@@ -598,7 +598,7 @@
    "fb_vid": "2628221101032759"
   },
   "20261220180942": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "He Tried to Steal the Crown Jewels Dressed as a Priest... and the King Forgave Him",
    "ready": "colonel-blood",
    "created": "2026-12-20T18:09:42.309888+00:00",
@@ -704,7 +704,123 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261220180942/thumb.jpg",
    "duration": 42.8,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220180942.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220180942_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220180942_thumb.jpg",
+   "posted": {
+    "youtube": "6PEieVg_PFQ",
+    "facebook": "1177170708019030"
+   },
+   "fb_vid": "1177170708019030"
+  },
+  "20261220182201": {
+   "stage": "approved",
+   "topic": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Gave Them Away",
+   "ready": "hatton-garden",
+   "created": "2026-12-20T18:22:01.106337+00:00",
+   "script": {
+    "id": "hatton-garden",
+    "title": "THE GRANDPA GANG",
+    "thumb_words": [
+     "WRONG",
+     "CAR."
+    ],
+    "money": "£14 MILLION",
+    "yt_title": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Gave Them Away",
+    "description": "Over Easter 2015 a gang of older men drilled through a concrete wall into the Hatton Garden safe deposit vault in London. A car caught on camera led police to them.",
+    "tags": [
+     "hatton garden heist",
+     "true crime",
+     "heist",
+     "london",
+     "one clue case",
+     "shorts",
+     "vault",
+     "crime story",
+     "cartoon",
+     "uk"
+    ],
+    "place": "London, UK",
+    "year": "2015",
+    "setting": "vault",
+    "villain": "thief",
+    "crew": 3,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "jewels",
+    "clue": "plate",
+    "found_items": [
+     "cctv"
+    ],
+    "security": [
+     {
+      "icon": "lock",
+      "label": "STEEL DOOR",
+      "word": "steel"
+     },
+     {
+      "icon": "fence",
+      "label": "CONCRETE",
+      "word": "concrete"
+     },
+     {
+      "icon": "alarm",
+      "label": "ALARM",
+      "word": "alarm"
+     }
+    ],
+    "amount": "£14 MILLION",
+    "sentence": "PRISON",
+    "beats": [
+     {
+      "line": "A gang of grandpas broke into a London vault. Then their own car gave them away.",
+      "word": "car",
+      "label": "THE GRANDPA GANG"
+     },
+     {
+      "line": "London, Easter 2015. A gang of older men, one in his seventies, climbed down a lift shaft.",
+      "word": "lift",
+      "label": "THE PLAN"
+     },
+     {
+      "line": "The vault had a heavy steel door, thick concrete walls, and an alarm linked to the police.",
+      "word": "alarm",
+      "label": "LOCKED TIGHT"
+     },
+     {
+      "line": "They drilled right through the concrete wall, and emptied boxes. Around fourteen million pounds.",
+      "word": "fourteen",
+      "label": "GONE"
+     },
+     {
+      "line": "But one of them drove his own car to the job, and cameras on the street saw it.",
+      "word": "cameras",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "Police traced the car to its owner, then bugged it, and heard the gang talking about the job.",
+      "word": "talking",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "Police raided their homes, and most of the gang went to prison.",
+      "word": "prison",
+      "label": "BUSTED"
+     },
+     {
+      "line": "A part of the treasure was never found. Who do you think still has it?",
+      "word": "Who",
+      "label": "STILL MISSING"
+     }
+    ],
+    "topic": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Gave Them Away",
+    "number": 7
+   },
+   "script_model": "hand-written",
+   "number": 7,
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261220182201/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261220182201/thumb.jpg",
+   "duration": 43.1,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220182201.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220182201_thumb.jpg"
   }
  },
  "used_topics": [
@@ -713,7 +829,8 @@
   "mona-lisa-1911",
   "silk-road-gmail",
   "bangladesh-bank",
-  "colonel-blood"
+  "colonel-blood",
+  "hatton-garden"
  ],
  "posted": [
   {
@@ -755,10 +872,27 @@
    "at": "2026-12-19T18:27:13.431516+00:00",
    "youtube": "4tyTL1_y694",
    "facebook": "2628221101032759"
+  },
+  {
+   "id": "20261220180942",
+   "topic": "He Tried to Steal the Crown Jewels Dressed as a Priest... and the King Forgave Him",
+   "title": "He Tried to Steal the Crown Jewels Dressed as a Priest... and the King Forgave Him",
+   "at": "2026-12-20T18:22:00.435794+00:00",
+   "youtube": "6PEieVg_PFQ",
+   "facebook": "1177170708019030"
   }
  ],
  "paused": false,
- "case_no": 5,
- "last_post_at": "2026-12-19T18:27:13.431491+00:00",
- "fb_resched_done": true
+ "case_no": 6,
+ "last_post_at": "2026-12-20T18:22:00.435778+00:00",
+ "fb_resched_done": true,
+ "thumb_todo": [
+  {
+   "vid": "6PEieVg_PFQ",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261220180942.jpg",
+   "at": "2026-12-20T18:21:50.213598+00:00",
+   "tries": 0,
+   "title": "He Tried to Steal the Crown Jewels Dressed as a Priest... an"
+  }
+ ]
 }

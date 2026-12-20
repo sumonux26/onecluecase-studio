@@ -596,6 +596,115 @@
     "facebook": "2628221101032759"
    },
    "fb_vid": "2628221101032759"
+  },
+  "20261220180942": {
+   "stage": "approved",
+   "topic": "He Tried to Steal the Crown Jewels Dressed as a Priest... and the King Forgave Him",
+   "ready": "colonel-blood",
+   "created": "2026-12-20T18:09:42.309888+00:00",
+   "script": {
+    "id": "colonel-blood",
+    "title": "THE CROWN JEWELS",
+    "thumb_words": [
+     "FAKE",
+     "PRIEST."
+    ],
+    "money": "CROWN JEWELS",
+    "yt_title": "He Tried to Steal the Crown Jewels Dressed as a Priest... and the King Forgave Him",
+    "description": "In 1671 Thomas Blood, disguised as a parson, befriended the keeper of the Crown Jewels and tried to steal them from the Tower of London.",
+    "tags": [
+     "crown jewels",
+     "colonel blood",
+     "tower of london",
+     "history",
+     "true crime",
+     "one clue case",
+     "shorts",
+     "heist",
+     "cartoon",
+     "england"
+    ],
+    "place": "London, England",
+    "year": "1671",
+    "setting": "vault",
+    "villain": "suit",
+    "crew": 3,
+    "disguise": true,
+    "finder": "suit",
+    "loot": "jewels",
+    "clue": "hat",
+    "found_items": [],
+    "security": [
+     {
+      "icon": "guard",
+      "label": "KEEPER",
+      "word": "keeper"
+     },
+     {
+      "icon": "lock",
+      "label": "IRON GRILLE",
+      "word": "grille"
+     },
+     {
+      "icon": "fence",
+      "label": "TOWER",
+      "word": "Tower"
+     }
+    ],
+    "amount": "CROWN JEWELS",
+    "sentence": "PARDONED",
+    "beats": [
+     {
+      "line": "A fake priest tried to steal the King's crown. And the King let him go.",
+      "word": "priest",
+      "label": "CROWN JEWELS"
+     },
+     {
+      "line": "London, 1671. Thomas Blood dressed as a priest, and became friends with the old jewel keeper.",
+      "word": "priest",
+      "label": "UNDERCOVER"
+     },
+     {
+      "line": "The jewels sat in the Tower of London, behind an iron grille, watched by the keeper.",
+      "word": "keeper",
+      "label": "GUARDED"
+     },
+     {
+      "line": "One morning, his gang knocked the keeper down, flattened the crown, and hid it under a cloak.",
+      "word": "crown",
+      "label": "STOLEN"
+     },
+     {
+      "line": "But the keeper's son came home at that exact moment, and raised the alarm.",
+      "word": "alarm",
+      "label": "BAD TIMING"
+     },
+     {
+      "line": "Guards chased the gang through the Tower, and grabbed Blood before he reached his horse.",
+      "word": "grabbed",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "Then the King met him in person. And instead of punishing him, he forgave him.",
+      "word": "forgave",
+      "label": "PARDONED"
+     },
+     {
+      "line": "Nobody knows why the King let him go. Why do you think he did it?",
+      "word": "Why",
+      "label": "STILL A MYSTERY"
+     }
+    ],
+    "topic": "He Tried to Steal the Crown Jewels Dressed as a Priest... and the King Forgave Him",
+    "number": 6
+   },
+   "script_model": "hand-written",
+   "number": 6,
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261220180942/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261220180942/thumb.jpg",
+   "duration": 42.8,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220180942.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220180942_thumb.jpg"
   }
  },
  "used_topics": [
@@ -603,7 +712,8 @@
   "train-1963",
   "mona-lisa-1911",
   "silk-road-gmail",
-  "bangladesh-bank"
+  "bangladesh-bank",
+  "colonel-blood"
  ],
  "posted": [
   {

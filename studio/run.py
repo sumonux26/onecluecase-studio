@@ -156,6 +156,36 @@ def fetch(path, url):
         if r.status_code == 200: open(path, 'wb').write(r.content)
     return bool(path) and os.path.exists(path)
 
+UPL = publish
+# ------------------------------------------------------------------ YouTube thumbnails: set a while after upload (a Short takes it only once YouTube has processed it)
+def queue_thumb(st, iid, vid, thumb, title=''):
+    if not (vid and thumb and os.path.exists(thumb)): return
+    jpg = os.path.splitext(thumb)[0] + '_yt.jpg'
+    try:
+        __import__('subprocess').run(['ffmpeg', '-v', 'error', '-y', '-i', thumb, '-q:v', '2', jpg], check=True)
+        url = UPL.public_url(jpg, f'th_{iid}.jpg')
+    except Exception as e: log('thumbnail store failed:', str(e)[:200]); return
+    st.setdefault('thumb_todo', []).append({'vid': vid, 'url': url, 'at': now().isoformat(), 'tries': 0, 'title': title[:60]})
+
+def do_thumbs(st):
+    if not st.get('thumb_todo') or not UPL.yt_enabled(): return
+    left = []
+    for t in st['thumb_todo']:
+        if (now() - dt.datetime.fromisoformat(t['at'])).total_seconds() < 15 * 60: left.append(t); continue
+        err = ''
+        try:
+            r = UPL.requests.get(t['url'], timeout=60)
+            if r.status_code != 200: err = f'thumbnail file {r.status_code}'
+            else:
+                os.makedirs(WORK, exist_ok=True); p = os.path.join(WORK, f"th_{t['vid']}.jpg"); open(p, 'wb').write(r.content)
+                err = UPL.yt_set_thumb(t['vid'], p)
+        except Exception as e: err = str(e)[:300]
+        if not err: log('thumbnail set', t['vid']); continue
+        t['tries'] += 1; t['err'] = err; t['at'] = now().isoformat(); log('thumbnail failed', t['vid'], err)
+        if t['tries'] >= 5: say(st, f"⚠️ YouTube thumbnail not set: {t.get('title', '')}\n{err[:300]}"); continue
+        left.append(t)
+    st['thumb_todo'] = left
+
 def publish_item(st, iid):
     it = st['items'][iid]; ep = it['script']; res = it.setdefault('posted', {})
     if not fetch(it['video'], it.get('video_url')): log('video file missing, re-render'); it['stage'] = 'make'; return
@@ -165,7 +195,7 @@ def publish_item(st, iid):
     title = ep.get('yt_title', it['topic'])[:90]
     desc = ep.get('description', '') + f"\n\nCase file {ep.get('number', 0):03d}: {ep.get('title', '')}\nNew case every day. Real crimes. One tiny mistake.\n\n#onecluecase #truecrime #heist #shorts"
     if publish.yt_enabled() and 'youtube' not in res:
-        try: res['youtube'] = publish.yt_upload(it['video'], title + ' #shorts', desc, ep.get('tags', []), thumb=it.get('thumb'), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube'])
+        try: res['youtube'] = publish.yt_upload(it['video'], title + ' #shorts', desc, ep.get('tags', []), privacy='private' if DRAFT else 'public'); log('youtube', res['youtube']); queue_thumb(st, iid, res['youtube'], it.get('thumb'), title)
         except Exception as e: log('youtube failed:', str(e)[:300]); it['last_error'] = 'youtube: ' + str(e)[:300]
     if publish.fb_enabled() and 'facebook' not in res:
         try: res['facebook'] = publish.fb_reel(it['video'], title + '\n\n' + desc, memo=it, draft=DRAFT); log('facebook', res['facebook'])
@@ -255,6 +285,7 @@ def main():
     if not st.get('tg_chat'):
         log('waiting for the owner to send /start in Telegram'); save(st); return
     try:
+        if not st['paused']: do_thumbs(st); save(st)
         if not st['paused'] and DRAFT:
             fb_resched_drafts(st); save(st)
             for iid in open_items(st, ('preview', 'approved'))[:1]: publish_item(st, iid); save(st)

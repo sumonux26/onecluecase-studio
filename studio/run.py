@@ -134,7 +134,10 @@ def make_video(st, iid):
         it['render_fail'] = it.get('render_fail', 0) + 1
         if it['render_fail'] >= 2: it['stage'] = 'need_script'; it.pop('script', None)
         return
-    th = thumb.make(ep, os.path.join(d, 'thumb.jpg'))
+    recent = [v.get('thumb_look') for _, v in sorted(st['items'].items()) if v.get('thumb_look') and v is not it][-2:]
+    th = os.path.join(d, 'thumb.jpg')
+    try: it['thumb_look'] = thumb.make_portrait(ep, th, recent)        # 9:16 cover, a different look from the last two
+    except Exception as e: log('portrait cover failed, 16:9 one instead:', str(e)[:200]); th = thumb.make(ep, th)
     it.update(stage='preview', video=out, thumb=th, duration=round(secs, 1))
     try:
         it['video_url'] = publish.public_url(out, f'oc_{iid}.mp4'); it['thumb_url'] = publish.public_url(th, f'oc_{iid}_thumb.jpg')

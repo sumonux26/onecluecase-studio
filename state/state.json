@@ -712,7 +712,7 @@
    "fb_vid": "1177170708019030"
   },
   "20261220182201": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Gave Them Away",
    "ready": "hatton-garden",
    "created": "2026-12-20T18:22:01.106337+00:00",
@@ -820,7 +820,12 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261220182201/thumb.jpg",
    "duration": 43.1,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220182201.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220182201_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261220182201_thumb.jpg",
+   "posted": {
+    "youtube": "3hRZhAQ2G2w",
+    "facebook": "1174225162155017"
+   },
+   "fb_vid": "1174225162155017"
   }
  },
  "used_topics": [
@@ -880,11 +885,19 @@
    "at": "2026-12-20T18:22:00.435794+00:00",
    "youtube": "6PEieVg_PFQ",
    "facebook": "1177170708019030"
+  },
+  {
+   "id": "20261220182201",
+   "topic": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Gave Them Away",
+   "title": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Gave Them Away",
+   "at": "2026-12-20T18:35:27.857373+00:00",
+   "youtube": "3hRZhAQ2G2w",
+   "facebook": "1174225162155017"
   }
  ],
  "paused": false,
- "case_no": 6,
- "last_post_at": "2026-12-20T18:22:00.435778+00:00",
+ "case_no": 7,
+ "last_post_at": "2026-12-20T18:35:27.857355+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -893,6 +906,13 @@
    "at": "2026-12-20T18:21:50.213598+00:00",
    "tries": 0,
    "title": "He Tried to Steal the Crown Jewels Dressed as a Priest... an"
+  },
+  {
+   "vid": "3hRZhAQ2G2w",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261220182201.jpg",
+   "at": "2026-12-20T18:35:13.699653+00:00",
+   "tries": 0,
+   "title": "A Gang of Grandpas Drilled Into a Vault... Then Their Car Ga"
   }
  ]
 }

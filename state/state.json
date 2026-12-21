@@ -945,7 +945,7 @@
    "fb_vid": "1873166890476029"
   },
   "20261221181846": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "They Changed Their Faces With Movie Makeup... Then Dropped a Phone",
    "ready": "graff-2009",
    "created": "2026-12-21T18:18:46.291266+00:00",
@@ -1054,7 +1054,12 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261221181846/thumb.jpg",
    "duration": 40.5,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221181846.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221181846_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221181846_thumb.jpg",
+   "posted": {
+    "youtube": "bC60MPD3W5o",
+    "facebook": "1713730780094371"
+   },
+   "fb_vid": "1713730780094371"
   }
  },
  "used_topics": [
@@ -1132,11 +1137,19 @@
    "at": "2026-12-21T18:18:45.576737+00:00",
    "youtube": "VnbRxaZLl5E",
    "facebook": "1873166890476029"
+  },
+  {
+   "id": "20261221181846",
+   "topic": "They Changed Their Faces With Movie Makeup... Then Dropped a Phone",
+   "title": "They Changed Their Faces With Movie Makeup... Then Dropped a Phone",
+   "at": "2026-12-21T18:31:36.088700+00:00",
+   "youtube": "bC60MPD3W5o",
+   "facebook": "1713730780094371"
   }
  ],
  "paused": false,
- "case_no": 8,
- "last_post_at": "2026-12-21T18:18:45.576720+00:00",
+ "case_no": 9,
+ "last_post_at": "2026-12-21T18:31:36.088676+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -1145,6 +1158,13 @@
    "at": "2026-12-21T18:18:33.421549+00:00",
    "tries": 0,
    "title": "Robbers Came for £3 Million in Cash... and Found £26 Million"
+  },
+  {
+   "vid": "bC60MPD3W5o",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261221181846.jpg",
+   "at": "2026-12-21T18:31:21.595605+00:00",
+   "tries": 0,
+   "title": "They Changed Their Faces With Movie Makeup... Then Dropped a"
   }
  ]
 }

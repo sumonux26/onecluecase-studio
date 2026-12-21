@@ -826,6 +826,118 @@
     "facebook": "1174225162155017"
    },
    "fb_vid": "1174225162155017"
+  },
+  "20261221180617": {
+   "stage": "approved",
+   "topic": "Robbers Came for £3 Million in Cash... and Found £26 Million in Gold",
+   "ready": "brinks-mat",
+   "created": "2026-12-21T18:06:17.394463+00:00",
+   "script": {
+    "id": "brinks-mat",
+    "title": "THE WRONG TREASURE",
+    "thumb_words": [
+     "INSIDE",
+     "MAN."
+    ],
+    "money": "£26 MILLION",
+    "yt_title": "Robbers Came for £3 Million in Cash... and Found £26 Million in Gold",
+    "description": "In 1983 robbers broke into the Brink's-Mat warehouse at Heathrow expecting cash and found gold bars worth 26 million pounds. A security guard who helped them was the weak link.",
+    "tags": [
+     "brinks mat robbery",
+     "gold",
+     "heathrow",
+     "true crime",
+     "heist",
+     "one clue case",
+     "shorts",
+     "uk",
+     "cartoon",
+     "crime story"
+    ],
+    "place": "London, UK",
+    "year": "1983",
+    "setting": "vault",
+    "villain": "thief",
+    "crew": 3,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "gold",
+    "clue": "key",
+    "found_items": [
+     "photo"
+    ],
+    "security": [
+     {
+      "icon": "safe",
+      "label": "VAULT",
+      "word": "vault"
+     },
+     {
+      "icon": "lock",
+      "label": "LOCKS",
+      "word": "locks"
+     },
+     {
+      "icon": "guard",
+      "label": "GUARDS",
+      "word": "guards"
+     }
+    ],
+    "amount": "£26 MILLION",
+    "sentence": "PRISON",
+    "beats": [
+     {
+      "line": "Robbers came for three million in cash. They found twenty six million in gold.",
+      "word": "gold",
+      "label": "WRONG TREASURE"
+     },
+     {
+      "line": "London, 1983. A guard at the warehouse near Heathrow airport secretly helped the gang get inside.",
+      "word": "secretly",
+      "label": "INSIDE MAN"
+     },
+     {
+      "line": "The warehouse had a vault, heavy locks, and guards on duty all night.",
+      "word": "guards",
+      "label": "SECURE"
+     },
+     {
+      "line": "Inside the vault they found thousands of gold bars. Twenty six million pounds.",
+      "word": "gold",
+      "label": "JACKPOT"
+     },
+     {
+      "line": "But the robbers knew too much about the building, and police asked who had told them.",
+      "word": "told",
+      "label": "TOO MUCH"
+     },
+     {
+      "line": "Detectives looked at every guard. One had family ties to a robber, and soon he talked.",
+      "word": "talked",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "His statement led police to the gang, and two of them got twenty five years.",
+      "word": "twenty",
+      "label": "PRISON"
+     },
+     {
+      "line": "Much of the gold was melted and never found. Where do you think it went?",
+      "word": "Where",
+      "label": "NEVER FOUND"
+     }
+    ],
+    "topic": "Robbers Came for £3 Million in Cash... and Found £26 Million in Gold",
+    "number": 8
+   },
+   "script_model": "hand-written",
+   "number": 8,
+   "thumb_look": "evidence",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261221180617/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261221180617/thumb.jpg",
+   "duration": 42.9,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221180617.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221180617_thumb.jpg"
   }
  },
  "used_topics": [
@@ -835,7 +947,8 @@
   "silk-road-gmail",
   "bangladesh-bank",
   "colonel-blood",
-  "hatton-garden"
+  "hatton-garden",
+  "brinks-mat"
  ],
  "posted": [
   {

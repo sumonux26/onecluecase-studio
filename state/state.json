@@ -828,7 +828,7 @@
    "fb_vid": "1174225162155017"
   },
   "20261221180617": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Robbers Came for £3 Million in Cash... and Found £26 Million in Gold",
    "ready": "brinks-mat",
    "created": "2026-12-21T18:06:17.394463+00:00",
@@ -937,7 +937,124 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261221180617/thumb.jpg",
    "duration": 42.9,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221180617.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221180617_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221180617_thumb.jpg",
+   "posted": {
+    "youtube": "VnbRxaZLl5E",
+    "facebook": "1873166890476029"
+   },
+   "fb_vid": "1873166890476029"
+  },
+  "20261221181846": {
+   "stage": "approved",
+   "topic": "They Changed Their Faces With Movie Makeup... Then Dropped a Phone",
+   "ready": "graff-2009",
+   "created": "2026-12-21T18:18:46.291266+00:00",
+   "script": {
+    "id": "graff-2009",
+    "title": "THE MASK HEIST",
+    "thumb_words": [
+     "ONE",
+     "PHONE."
+    ],
+    "money": "£40 MILLION",
+    "yt_title": "They Changed Their Faces With Movie Makeup... Then Dropped a Phone",
+    "description": "In 2009 two robbers wearing professional prosthetic makeup stole jewels worth about 40 million pounds from Graff in London. A phone dropped during the getaway helped police find the gang.",
+    "tags": [
+     "graff diamonds heist",
+     "london",
+     "true crime",
+     "heist",
+     "jewels",
+     "one clue case",
+     "shorts",
+     "disguise",
+     "cartoon",
+     "crime story"
+    ],
+    "place": "London, UK",
+    "year": "2009",
+    "setting": "shop",
+    "villain": "suit",
+    "crew": 2,
+    "disguise": true,
+    "finder": "detective",
+    "loot": "jewels",
+    "clue": "phone",
+    "found_items": [
+     "card"
+    ],
+    "security": [
+     {
+      "icon": "camera",
+      "label": "CAMERAS",
+      "word": "cameras"
+     },
+     {
+      "icon": "guard",
+      "label": "GUARD",
+      "word": "guard"
+     },
+     {
+      "icon": "lock",
+      "label": "LOCKED DOOR",
+      "word": "locked"
+     }
+    ],
+    "amount": "£40 MILLION",
+    "sentence": "23 YEARS",
+    "beats": [
+     {
+      "line": "They wore movie makeup so no camera could know their faces. Then one dropped a phone.",
+      "word": "phone",
+      "label": "PERFECT DISGUISE"
+     },
+     {
+      "line": "London, 2009. A makeup artist changed their faces for a music video, or so they told him.",
+      "word": "makeup",
+      "label": "FAKE FACES"
+     },
+     {
+      "line": "The jewellery shop had cameras, a guard at the door, and locked showcases.",
+      "word": "locked",
+      "label": "SECURE"
+     },
+     {
+      "line": "In minutes they took forty three pieces of jewellery. Around forty million pounds.",
+      "word": "forty",
+      "label": "GONE"
+     },
+     {
+      "line": "But in the getaway, as they switched cars, one of them dropped his mobile phone.",
+      "word": "dropped",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "Police found the phone, and the numbers inside led them to the rest of the gang.",
+      "word": "phone",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "The gang were arrested, and the longest sentence was twenty three years.",
+      "word": "arrested",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "The jewels were never found. Where would you look first?",
+      "word": "Where",
+      "label": "NEVER FOUND"
+     }
+    ],
+    "topic": "They Changed Their Faces With Movie Makeup... Then Dropped a Phone",
+    "number": 9
+   },
+   "script_model": "hand-written",
+   "number": 9,
+   "thumb_look": "duel",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261221181846/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261221181846/thumb.jpg",
+   "duration": 40.5,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221181846.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261221181846_thumb.jpg"
   }
  },
  "used_topics": [
@@ -948,7 +1065,8 @@
   "bangladesh-bank",
   "colonel-blood",
   "hatton-garden",
-  "brinks-mat"
+  "brinks-mat",
+  "graff-2009"
  ],
  "posted": [
   {
@@ -1006,11 +1124,27 @@
    "at": "2026-12-20T18:35:27.857373+00:00",
    "youtube": "3hRZhAQ2G2w",
    "facebook": "1174225162155017"
+  },
+  {
+   "id": "20261221180617",
+   "topic": "Robbers Came for £3 Million in Cash... and Found £26 Million in Gold",
+   "title": "Robbers Came for £3 Million in Cash... and Found £26 Million in Gold",
+   "at": "2026-12-21T18:18:45.576737+00:00",
+   "youtube": "VnbRxaZLl5E",
+   "facebook": "1873166890476029"
   }
  ],
  "paused": false,
- "case_no": 7,
- "last_post_at": "2026-12-20T18:35:27.857355+00:00",
+ "case_no": 8,
+ "last_post_at": "2026-12-21T18:18:45.576720+00:00",
  "fb_resched_done": true,
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "VnbRxaZLl5E",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261221180617.jpg",
+   "at": "2026-12-21T18:18:33.421549+00:00",
+   "tries": 0,
+   "title": "Robbers Came for £3 Million in Cash... and Found £26 Million"
+  }
+ ]
 }

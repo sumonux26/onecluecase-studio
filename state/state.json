@@ -1060,6 +1060,116 @@
     "facebook": "1713730780094371"
    },
    "fb_vid": "1713730780094371"
+  },
+  "20261222180548": {
+   "stage": "approved",
+   "topic": "A Burglar Checked His Facebook During the Robbery... and Forgot to Log Out",
+   "ready": "facebook-burglar",
+   "created": "2026-12-22T18:05:48.560781+00:00",
+   "script": {
+    "id": "facebook-burglar",
+    "title": "THE FACEBOOK BURGLAR",
+    "thumb_words": [
+     "STILL",
+     "LOGGED."
+    ],
+    "money": "2 RINGS",
+    "yt_title": "A Burglar Checked His Facebook During the Robbery... and Forgot to Log Out",
+    "description": "In 2009 in West Virginia, a burglar used the victim's computer to check his own Facebook during a break in, and left it logged in.",
+    "tags": [
+     "facebook burglar",
+     "funny crime",
+     "true crime",
+     "burglary",
+     "one clue case",
+     "shorts",
+     "social media",
+     "cartoon",
+     "dumb criminals",
+     "usa"
+    ],
+    "place": "West Virginia, USA",
+    "year": "2009",
+    "setting": "house",
+    "villain": "thief",
+    "crew": 1,
+    "disguise": false,
+    "finder": "suit",
+    "loot": "jewels",
+    "clue": "laptop",
+    "found_items": [],
+    "security": [
+     {
+      "icon": "lock",
+      "label": "LOCKED DOOR",
+      "word": "locked"
+     },
+     {
+      "icon": "alarm",
+      "label": "NEIGHBORS",
+      "word": "neighbors"
+     },
+     {
+      "icon": "dog",
+      "label": "EMPTY HOUSE",
+      "word": "empty"
+     }
+    ],
+    "amount": "2 DIAMOND RINGS",
+    "sentence": "ARRESTED",
+    "beats": [
+     {
+      "line": "A burglar broke into a house, and then checked his Facebook. Big mistake.",
+      "word": "Facebook",
+      "label": "BREAK IN"
+     },
+     {
+      "line": "West Virginia, 2009. A man broke into a home while the owner was out.",
+      "word": "broke",
+      "label": "BREAK IN"
+     },
+     {
+      "line": "The house was locked and empty, and the neighbors saw nothing.",
+      "word": "neighbors",
+      "label": "NO WITNESS"
+     },
+     {
+      "line": "He grabbed two diamond rings. Easy job.",
+      "word": "rings",
+      "label": "STOLEN"
+     },
+     {
+      "line": "But first, he sat at the owner's computer, logged into his own Facebook, and walked away.",
+      "word": "logged",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "The owner came home, and found the stranger's Facebook page still open on screen.",
+      "word": "Facebook",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "Police knew exactly who to look for, and he was arrested soon after.",
+      "word": "arrested",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "Easiest case ever. What is the dumbest crime mistake you know?",
+      "word": "What",
+      "label": "COMMENT IT"
+     }
+    ],
+    "topic": "A Burglar Checked His Facebook During the Robbery... and Forgot to Log Out",
+    "number": 10
+   },
+   "script_model": "hand-written",
+   "number": 10,
+   "thumb_look": "caught",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261222180548/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261222180548/thumb.jpg",
+   "duration": 37.5,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222180548.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222180548_thumb.jpg"
   }
  },
  "used_topics": [
@@ -1071,7 +1181,8 @@
   "colonel-blood",
   "hatton-garden",
   "brinks-mat",
-  "graff-2009"
+  "graff-2009",
+  "facebook-burglar"
  ],
  "posted": [
   {

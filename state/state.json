@@ -1062,7 +1062,7 @@
    "fb_vid": "1713730780094371"
   },
   "20261222180548": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "A Burglar Checked His Facebook During the Robbery... and Forgot to Log Out",
    "ready": "facebook-burglar",
    "created": "2026-12-22T18:05:48.560781+00:00",
@@ -1169,7 +1169,124 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261222180548/thumb.jpg",
    "duration": 37.5,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222180548.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222180548_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222180548_thumb.jpg",
+   "posted": {
+    "youtube": "SfbP4cFaYaQ",
+    "facebook": "1700228274894901"
+   },
+   "fb_vid": "1700228274894901"
+  },
+  "20261222181927": {
+   "stage": "approved",
+   "topic": "He Rigged the Lottery From the Inside... Then a Store Camera Filmed Him",
+   "ready": "lottery-tipton",
+   "created": "2026-12-22T18:19:27.905267+00:00",
+   "script": {
+    "id": "lottery-tipton",
+    "title": "THE LOTTERY INSIDER",
+    "thumb_words": [
+     "ONE",
+     "VIDEO."
+    ],
+    "money": "$16.5 MILLION",
+    "yt_title": "He Rigged the Lottery From the Inside... Then a Store Camera Filmed Him",
+    "description": "Eddie Tipton, a lottery security worker, secretly rigged the number system. A store camera filmed him buying a 16.5 million dollar winning ticket.",
+    "tags": [
+     "lottery fraud",
+     "eddie tipton",
+     "true crime",
+     "fraud",
+     "one clue case",
+     "shorts",
+     "lottery",
+     "cartoon",
+     "crime story",
+     "usa"
+    ],
+    "place": "Iowa, USA",
+    "year": "2010",
+    "setting": "shop",
+    "villain": "suit",
+    "crew": 1,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "cash",
+    "clue": "cctv",
+    "found_items": [
+     "ticket"
+    ],
+    "security": [
+     {
+      "icon": "password",
+      "label": "CODE",
+      "word": "code"
+     },
+     {
+      "icon": "lock",
+      "label": "SEALED ROOM",
+      "word": "sealed"
+     },
+     {
+      "icon": "sensor",
+      "label": "AUDITS",
+      "word": "audits"
+     }
+    ],
+    "amount": "$16.5 MILLION",
+    "sentence": "25 YEARS",
+    "beats": [
+     {
+      "line": "He found a way to win the lottery every time. A store camera ruined it.",
+      "word": "camera",
+      "label": "RIGGED LOTTERY"
+     },
+     {
+      "line": "Eddie Tipton worked in lottery security. His job was to keep the draws fair.",
+      "word": "fair",
+      "label": "INSIDE MAN"
+     },
+     {
+      "line": "The number computers were in a sealed room, with secret code and audits.",
+      "word": "audits",
+      "label": "SAFE"
+     },
+     {
+      "line": "He hid code so he knew the numbers on certain days. One ticket was worth sixteen million dollars.",
+      "word": "sixteen",
+      "label": "JACKPOT"
+     },
+     {
+      "line": "But he bought that winning ticket himself, at a gas station, in front of a camera.",
+      "word": "camera",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "Years later, the lottery shared the video. People recognized his face and voice.",
+      "word": "video",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "Investigators found his hidden code. He was sentenced to twenty five years.",
+      "word": "sentenced",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "He won more jackpots before he was caught. How many do you think?",
+      "word": "How",
+      "label": "HOW MANY"
+     }
+    ],
+    "topic": "He Rigged the Lottery From the Inside... Then a Store Camera Filmed Him",
+    "number": 11
+   },
+   "script_model": "hand-written",
+   "number": 11,
+   "thumb_look": "evidence",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261222181927/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261222181927/thumb.jpg",
+   "duration": 41.4,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222181927.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222181927_thumb.jpg"
   }
  },
  "used_topics": [
@@ -1182,7 +1299,8 @@
   "hatton-garden",
   "brinks-mat",
   "graff-2009",
-  "facebook-burglar"
+  "facebook-burglar",
+  "lottery-tipton"
  ],
  "posted": [
   {
@@ -1256,11 +1374,27 @@
    "at": "2026-12-21T18:31:36.088700+00:00",
    "youtube": "bC60MPD3W5o",
    "facebook": "1713730780094371"
+  },
+  {
+   "id": "20261222180548",
+   "topic": "A Burglar Checked His Facebook During the Robbery... and Forgot to Log Out",
+   "title": "A Burglar Checked His Facebook During the Robbery... and Forgot to Log Out",
+   "at": "2026-12-22T18:19:27.016985+00:00",
+   "youtube": "SfbP4cFaYaQ",
+   "facebook": "1700228274894901"
   }
  ],
  "paused": false,
- "case_no": 9,
- "last_post_at": "2026-12-21T18:31:36.088676+00:00",
+ "case_no": 10,
+ "last_post_at": "2026-12-22T18:19:27.016961+00:00",
  "fb_resched_done": true,
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "SfbP4cFaYaQ",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261222180548.jpg",
+   "at": "2026-12-22T18:19:12.735593+00:00",
+   "tries": 0,
+   "title": "A Burglar Checked His Facebook During the Robbery... and For"
+  }
+ ]
 }

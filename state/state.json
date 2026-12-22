@@ -1177,7 +1177,7 @@
    "fb_vid": "1700228274894901"
   },
   "20261222181927": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "He Rigged the Lottery From the Inside... Then a Store Camera Filmed Him",
    "ready": "lottery-tipton",
    "created": "2026-12-22T18:19:27.905267+00:00",
@@ -1286,7 +1286,12 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261222181927/thumb.jpg",
    "duration": 41.4,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222181927.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222181927_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261222181927_thumb.jpg",
+   "posted": {
+    "youtube": "9VU0y25H9iM",
+    "facebook": "1162446809999269"
+   },
+   "fb_vid": "1162446809999269"
   }
  },
  "used_topics": [
@@ -1382,11 +1387,19 @@
    "at": "2026-12-22T18:19:27.016985+00:00",
    "youtube": "SfbP4cFaYaQ",
    "facebook": "1700228274894901"
+  },
+  {
+   "id": "20261222181927",
+   "topic": "He Rigged the Lottery From the Inside... Then a Store Camera Filmed Him",
+   "title": "He Rigged the Lottery From the Inside... Then a Store Camera Filmed Him",
+   "at": "2026-12-22T18:32:40.276766+00:00",
+   "youtube": "9VU0y25H9iM",
+   "facebook": "1162446809999269"
   }
  ],
  "paused": false,
- "case_no": 10,
- "last_post_at": "2026-12-22T18:19:27.016961+00:00",
+ "case_no": 11,
+ "last_post_at": "2026-12-22T18:32:40.276747+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -1395,6 +1408,13 @@
    "at": "2026-12-22T18:19:12.735593+00:00",
    "tries": 0,
    "title": "A Burglar Checked His Facebook During the Robbery... and For"
+  },
+  {
+   "vid": "9VU0y25H9iM",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261222181927.jpg",
+   "at": "2026-12-22T18:32:27.651962+00:00",
+   "tries": 0,
+   "title": "He Rigged the Lottery From the Inside... Then a Store Camera"
   }
  ]
 }

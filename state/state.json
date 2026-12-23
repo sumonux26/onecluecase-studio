@@ -1294,7 +1294,7 @@
    "fb_vid": "1162446809999269"
   },
   "20261223180626": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Everywhere",
    "ready": "maple-leaf",
    "created": "2026-12-23T18:06:26.752091+00:00",
@@ -1403,7 +1403,124 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261223180626/thumb.jpg",
    "duration": 41.8,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223180626.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223180626_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223180626_thumb.jpg",
+   "posted": {
+    "youtube": "MsXhg0YzcdI",
+    "facebook": "29199518929718752"
+   },
+   "fb_vid": "29199518929718752"
+  },
+  "20261223181909": {
+   "stage": "approved",
+   "topic": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash",
+   "ready": "fortaleza-tunnel",
+   "created": "2026-12-23T18:19:09.594831+00:00",
+   "script": {
+    "id": "fortaleza-tunnel",
+    "title": "THE TUNNEL HEIST",
+    "thumb_words": [
+     "TOO",
+     "RICH."
+    ],
+    "money": "$70 MILLION",
+    "yt_title": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash",
+    "description": "In 2005 a gang in Fortaleza, Brazil dug a tunnel from a fake landscaping shop into the central bank vault. Buying cars with cash the next day drew police to them.",
+    "tags": [
+     "banco central heist",
+     "fortaleza",
+     "brazil",
+     "tunnel heist",
+     "true crime",
+     "one clue case",
+     "shorts",
+     "bank robbery",
+     "cartoon",
+     "crime story"
+    ],
+    "place": "Fortaleza, Brazil",
+    "year": "2005",
+    "setting": "bank",
+    "villain": "thief",
+    "crew": 3,
+    "disguise": true,
+    "finder": "detective",
+    "loot": "cash",
+    "clue": "receipt",
+    "found_items": [
+     "plate"
+    ],
+    "security": [
+     {
+      "icon": "safe",
+      "label": "VAULT",
+      "word": "vault"
+     },
+     {
+      "icon": "alarm",
+      "label": "SENSORS",
+      "word": "sensors"
+     },
+     {
+      "icon": "fence",
+      "label": "CONCRETE",
+      "word": "concrete"
+     }
+    ],
+    "amount": "$70 MILLION",
+    "sentence": "ARRESTED",
+    "beats": [
+     {
+      "line": "They dug into a bank and took seventy million. Then they went car shopping.",
+      "word": "shopping",
+      "label": "BANK TUNNEL"
+     },
+     {
+      "line": "Brazil, 2005. The gang rented a house nearby and pretended to run a garden shop.",
+      "word": "garden",
+      "label": "FAKE SHOP"
+     },
+     {
+      "line": "Under the street sat the central bank vault, with concrete walls and sensors.",
+      "word": "sensors",
+      "label": "UNDERGROUND"
+     },
+     {
+      "line": "For three months they dug a long tunnel, and over one weekend took about seventy million dollars.",
+      "word": "seventy",
+      "label": "GONE"
+     },
+     {
+      "line": "Days later, some of them paid for a pile of cars with cash.",
+      "word": "cash",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "Police stopped a truck carrying the new cars, and found money hidden inside.",
+      "word": "money",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "That led to the gang, and many of them were arrested.",
+      "word": "arrested",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "Most of the cash was never recovered. Where would you hide that much?",
+      "word": "Where",
+      "label": "STILL MISSING"
+     }
+    ],
+    "topic": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash",
+    "number": 13
+   },
+   "script_model": "hand-written",
+   "number": 13,
+   "thumb_look": "caught",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261223181909/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261223181909/thumb.jpg",
+   "duration": 39.3,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223181909.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223181909_thumb.jpg"
   }
  },
  "used_topics": [
@@ -1418,7 +1535,8 @@
   "graff-2009",
   "facebook-burglar",
   "lottery-tipton",
-  "maple-leaf"
+  "maple-leaf",
+  "fortaleza-tunnel"
  ],
  "posted": [
   {
@@ -1508,11 +1626,27 @@
    "at": "2026-12-22T18:32:40.276766+00:00",
    "youtube": "9VU0y25H9iM",
    "facebook": "1162446809999269"
+  },
+  {
+   "id": "20261223180626",
+   "topic": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Everywhere",
+   "title": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Everywhere",
+   "at": "2026-12-23T18:19:08.755361+00:00",
+   "youtube": "MsXhg0YzcdI",
+   "facebook": "29199518929718752"
   }
  ],
  "paused": false,
- "case_no": 11,
- "last_post_at": "2026-12-22T18:32:40.276747+00:00",
+ "case_no": 12,
+ "last_post_at": "2026-12-23T18:19:08.755341+00:00",
  "fb_resched_done": true,
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "MsXhg0YzcdI",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261223180626.jpg",
+   "at": "2026-12-23T18:18:55.505930+00:00",
+   "tries": 0,
+   "title": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Eve"
+  }
+ ]
 }

@@ -1292,6 +1292,118 @@
     "facebook": "1162446809999269"
    },
    "fb_vid": "1162446809999269"
+  },
+  "20261223180626": {
+   "stage": "approved",
+   "topic": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Everywhere",
+   "ready": "maple-leaf",
+   "created": "2026-12-23T18:06:26.752091+00:00",
+   "script": {
+    "id": "maple-leaf",
+    "title": "THE GOLD COIN HEIST",
+    "thumb_words": [
+     "GOLD",
+     "DUST."
+    ],
+    "money": "€3.75 MILLION",
+    "yt_title": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Everywhere",
+    "description": "In 2017 thieves stole the Big Maple Leaf, a 100 kilogram gold coin, from the Bode Museum in Berlin. Traces of gold dust helped convict them.",
+    "tags": [
+     "big maple leaf",
+     "gold coin heist",
+     "berlin",
+     "museum heist",
+     "true crime",
+     "one clue case",
+     "shorts",
+     "gold",
+     "cartoon",
+     "germany"
+    ],
+    "place": "Berlin, Germany",
+    "year": "2017",
+    "setting": "museum",
+    "villain": "thief",
+    "crew": 3,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "gold",
+    "clue": "coin",
+    "found_items": [
+     "glove"
+    ],
+    "security": [
+     {
+      "icon": "alarm",
+      "label": "ALARM",
+      "word": "alarm"
+     },
+     {
+      "icon": "lock",
+      "label": "GLASS CASE",
+      "word": "glass"
+     },
+     {
+      "icon": "guard",
+      "label": "GUARDS",
+      "word": "guards"
+     }
+    ],
+    "amount": "€3.75 MILLION",
+    "sentence": "PRISON",
+    "beats": [
+     {
+      "line": "They stole a gold coin as heavy as a person. Then gold dust gave them away.",
+      "word": "dust",
+      "label": "100 KG GOLD COIN"
+     },
+     {
+      "line": "Berlin, 2017. One of the thieves worked as a guard at the museum, and knew the way in.",
+      "word": "guard",
+      "label": "INSIDE MAN"
+     },
+     {
+      "line": "The coin weighed one hundred kilos, inside bulletproof glass, in a museum with an alarm.",
+      "word": "alarm",
+      "label": "TOO HEAVY"
+     },
+     {
+      "line": "At night they climbed in through a window, and rolled the coin out in a wheelbarrow.",
+      "word": "wheelbarrow",
+      "label": "GONE"
+     },
+     {
+      "line": "But cutting gold leaves tiny pieces behind, on clothes, cars, and gloves.",
+      "word": "gloves",
+      "label": "MISTAKE"
+     },
+     {
+      "line": "Police found tiny bits of the same rare gold on the suspects' things.",
+      "word": "gold",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "The court matched the gold, and the thieves were sent to prison.",
+      "word": "prison",
+      "label": "GUILTY"
+     },
+     {
+      "line": "The coin was never found, probably cut and sold. Would you have melted it?",
+      "word": "melted",
+      "label": "NEVER FOUND"
+     }
+    ],
+    "topic": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Everywhere",
+    "number": 12
+   },
+   "script_model": "hand-written",
+   "number": 12,
+   "thumb_look": "duel",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261223180626/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261223180626/thumb.jpg",
+   "duration": 41.8,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223180626.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223180626_thumb.jpg"
   }
  },
  "used_topics": [
@@ -1305,7 +1417,8 @@
   "brinks-mat",
   "graff-2009",
   "facebook-burglar",
-  "lottery-tipton"
+  "lottery-tipton",
+  "maple-leaf"
  ],
  "posted": [
   {

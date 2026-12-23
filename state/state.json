@@ -1411,7 +1411,7 @@
    "fb_vid": "29199518929718752"
   },
   "20261223181909": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash",
    "ready": "fortaleza-tunnel",
    "created": "2026-12-23T18:19:09.594831+00:00",
@@ -1520,7 +1520,12 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261223181909/thumb.jpg",
    "duration": 39.3,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223181909.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223181909_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261223181909_thumb.jpg",
+   "posted": {
+    "youtube": "xp4Otg-XwZQ",
+    "facebook": "1163094616501475"
+   },
+   "fb_vid": "1163094616501475"
   }
  },
  "used_topics": [
@@ -1634,11 +1639,19 @@
    "at": "2026-12-23T18:19:08.755361+00:00",
    "youtube": "MsXhg0YzcdI",
    "facebook": "29199518929718752"
+  },
+  {
+   "id": "20261223181909",
+   "topic": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash",
+   "title": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash",
+   "at": "2026-12-23T18:31:56.425585+00:00",
+   "youtube": "xp4Otg-XwZQ",
+   "facebook": "1163094616501475"
   }
  ],
  "paused": false,
- "case_no": 12,
- "last_post_at": "2026-12-23T18:19:08.755341+00:00",
+ "case_no": 13,
+ "last_post_at": "2026-12-23T18:31:56.425564+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -1647,6 +1660,13 @@
    "at": "2026-12-23T18:18:55.505930+00:00",
    "tries": 0,
    "title": "Thieves Stole a 100 Kilo Gold Coin... and Left Gold Dust Eve"
+  },
+  {
+   "vid": "xp4Otg-XwZQ",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261223181909.jpg",
+   "at": "2026-12-23T18:31:45.612346+00:00",
+   "tries": 0,
+   "title": "They Dug a Tunnel Into a Bank... Then Bought Cars With Cash"
   }
  ]
 }

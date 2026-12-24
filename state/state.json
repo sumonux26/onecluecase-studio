@@ -1528,7 +1528,7 @@
    "fb_vid": "1163094616501475"
   },
   "20261224180518": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "She Said One Drop of Blood Could Run Hundreds of Tests... It Could Not",
    "ready": "theranos",
    "created": "2026-12-24T18:05:18.692280+00:00",
@@ -1637,7 +1637,124 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261224180518/thumb.jpg",
    "duration": 42.4,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224180518.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224180518_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224180518_thumb.jpg",
+   "posted": {
+    "youtube": "CkfIya81Pzc",
+    "facebook": "1022293237621085"
+   },
+   "fb_vid": "1022293237621085"
+  },
+  "20261224181924": {
+   "stage": "approved",
+   "topic": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin Leaves a Trail",
+   "ready": "bitfinex",
+   "created": "2026-12-24T18:19:24.225533+00:00",
+   "script": {
+    "id": "bitfinex",
+    "title": "THE BITCOIN COUPLE",
+    "thumb_words": [
+     "FOLLOW",
+     "COINS."
+    ],
+    "money": "$4.5 BILLION",
+    "yt_title": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin Leaves a Trail",
+    "description": "Bitcoin stolen in the 2016 Bitfinex hack was traced years later to a New York couple. Investigators followed the coins on the public blockchain.",
+    "tags": [
+     "bitfinex hack",
+     "bitcoin",
+     "crypto crime",
+     "true crime",
+     "money laundering",
+     "one clue case",
+     "shorts",
+     "hacker",
+     "cartoon",
+     "new york"
+    ],
+    "place": "New York, USA",
+    "year": "2022",
+    "setting": "online",
+    "villain": "suit",
+    "crew": 2,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "crypto",
+    "clue": "card",
+    "found_items": [
+     "laptop"
+    ],
+    "security": [
+     {
+      "icon": "password",
+      "label": "FAKE NAMES",
+      "word": "names"
+     },
+     {
+      "icon": "lock",
+      "label": "MANY WALLETS",
+      "word": "wallets"
+     },
+     {
+      "icon": "sensor",
+      "label": "MIXERS",
+      "word": "mixers"
+     }
+    ],
+    "amount": "$4.5 BILLION",
+    "sentence": "ARRESTED",
+    "beats": [
+     {
+      "line": "A couple held billions in stolen bitcoin. But bitcoin never forgets.",
+      "word": "forgets",
+      "label": "STOLEN BITCOIN"
+     },
+     {
+      "line": "In 2016, a hacker stole about one hundred twenty thousand bitcoin from an exchange.",
+      "word": "hacker",
+      "label": "THE HACK"
+     },
+     {
+      "line": "Years later, the coins were moved slowly, through mixers, many wallets, and fake names.",
+      "word": "names",
+      "label": "HIDDEN"
+     },
+     {
+      "line": "By 2022, those coins were worth about four and a half billion dollars.",
+      "word": "billion",
+      "label": "BILLIONS"
+     },
+     {
+      "line": "But every bitcoin move stays on a public record, forever.",
+      "word": "forever",
+      "label": "THE TRAIL"
+     },
+     {
+      "line": "Investigators followed the coins, step by step, to accounts linked to a New York couple.",
+      "word": "couple",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "Both were arrested. The husband admitted to the hack, and got five years.",
+      "word": "arrested",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "Police recovered billions in bitcoin. Is crypto really anonymous?",
+      "word": "anonymous",
+      "label": "NOT ANONYMOUS"
+     }
+    ],
+    "topic": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin Leaves a Trail",
+    "number": 15
+   },
+   "script_model": "hand-written",
+   "number": 15,
+   "thumb_look": "duel",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261224181924/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261224181924/thumb.jpg",
+   "duration": 42.9,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224181924.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224181924_thumb.jpg"
   }
  },
  "used_topics": [
@@ -1654,7 +1771,8 @@
   "lottery-tipton",
   "maple-leaf",
   "fortaleza-tunnel",
-  "theranos"
+  "theranos",
+  "bitfinex"
  ],
  "posted": [
   {
@@ -1760,11 +1878,27 @@
    "at": "2026-12-23T18:31:56.425585+00:00",
    "youtube": "xp4Otg-XwZQ",
    "facebook": "1163094616501475"
+  },
+  {
+   "id": "20261224180518",
+   "topic": "She Said One Drop of Blood Could Run Hundreds of Tests... It Could Not",
+   "title": "She Said One Drop of Blood Could Run Hundreds of Tests... It Could Not",
+   "at": "2026-12-24T18:19:23.327605+00:00",
+   "youtube": "CkfIya81Pzc",
+   "facebook": "1022293237621085"
   }
  ],
  "paused": false,
- "case_no": 13,
- "last_post_at": "2026-12-23T18:31:56.425564+00:00",
+ "case_no": 14,
+ "last_post_at": "2026-12-24T18:19:23.327588+00:00",
  "fb_resched_done": true,
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "CkfIya81Pzc",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261224180518.jpg",
+   "at": "2026-12-24T18:19:09.659256+00:00",
+   "tries": 0,
+   "title": "She Said One Drop of Blood Could Run Hundreds of Tests... It"
+  }
+ ]
 }

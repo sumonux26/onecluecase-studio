@@ -1526,6 +1526,118 @@
     "facebook": "1163094616501475"
    },
    "fb_vid": "1163094616501475"
+  },
+  "20261224180518": {
+   "stage": "approved",
+   "topic": "She Said One Drop of Blood Could Run Hundreds of Tests... It Could Not",
+   "ready": "theranos",
+   "created": "2026-12-24T18:05:18.692280+00:00",
+   "script": {
+    "id": "theranos",
+    "title": "THE ONE DROP LIE",
+    "thumb_words": [
+     "ONE",
+     "DROP."
+    ],
+    "money": "$9 BILLION",
+    "yt_title": "She Said One Drop of Blood Could Run Hundreds of Tests... It Could Not",
+    "description": "Theranos founder Elizabeth Holmes said her machine could run many tests from one drop of blood. A young employee and a journalist exposed the truth.",
+    "tags": [
+     "theranos",
+     "elizabeth holmes",
+     "fraud",
+     "silicon valley",
+     "true crime",
+     "one clue case",
+     "shorts",
+     "startup",
+     "cartoon",
+     "scam"
+    ],
+    "place": "Palo Alto, USA",
+    "year": "2015",
+    "setting": "office",
+    "villain": "suit",
+    "crew": 1,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "cash",
+    "clue": "letter",
+    "found_items": [
+     "data"
+    ],
+    "security": [
+     {
+      "icon": "lock",
+      "label": "SECRETS",
+      "word": "secrets"
+     },
+     {
+      "icon": "guard",
+      "label": "LAWYERS",
+      "word": "lawyers"
+     },
+     {
+      "icon": "password",
+      "label": "NDA",
+      "word": "contracts"
+     }
+    ],
+    "amount": "$9 BILLION",
+    "sentence": "11 YEARS",
+    "beats": [
+     {
+      "line": "She built a nine billion dollar company on one promise. One drop of blood. It was a lie.",
+      "word": "drop",
+      "label": "ONE DROP"
+     },
+     {
+      "line": "Silicon Valley. Elizabeth Holmes said her machine could test for many diseases from a finger prick.",
+      "word": "finger",
+      "label": "THE PROMISE"
+     },
+     {
+      "line": "The company kept everything hidden, with secrets, tough contracts, and lawyers.",
+      "word": "lawyers",
+      "label": "NO ONE KNEW"
+     },
+     {
+      "line": "Investors poured in money. On paper, the company was worth nine billion dollars.",
+      "word": "billion",
+      "label": "WORTH BILLIONS"
+     },
+     {
+      "line": "But the machine did not work, and many tests were run on normal lab machines.",
+      "word": "machine",
+      "label": "THE LIE"
+     },
+     {
+      "line": "A young employee spoke up, and a journalist wrote the story in 2015.",
+      "word": "story",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "The company collapsed. Holmes was sentenced to over eleven years in prison.",
+      "word": "prison",
+      "label": "CONVICTED"
+     },
+     {
+      "line": "Smart investors believed her for years. Would you have believed it?",
+      "word": "believed",
+      "label": "WOULD YOU?"
+     }
+    ],
+    "topic": "She Said One Drop of Blood Could Run Hundreds of Tests... It Could Not",
+    "number": 14
+   },
+   "script_model": "hand-written",
+   "number": 14,
+   "thumb_look": "evidence",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261224180518/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261224180518/thumb.jpg",
+   "duration": 42.4,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224180518.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224180518_thumb.jpg"
   }
  },
  "used_topics": [
@@ -1541,7 +1653,8 @@
   "facebook-burglar",
   "lottery-tipton",
   "maple-leaf",
-  "fortaleza-tunnel"
+  "fortaleza-tunnel",
+  "theranos"
  ],
  "posted": [
   {

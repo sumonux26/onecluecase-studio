@@ -1645,7 +1645,7 @@
    "fb_vid": "1022293237621085"
   },
   "20261224181924": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin Leaves a Trail",
    "ready": "bitfinex",
    "created": "2026-12-24T18:19:24.225533+00:00",
@@ -1754,7 +1754,12 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261224181924/thumb.jpg",
    "duration": 42.9,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224181924.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224181924_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261224181924_thumb.jpg",
+   "posted": {
+    "youtube": "YbaiGL0dijA",
+    "facebook": "1166114492851322"
+   },
+   "fb_vid": "1166114492851322"
   }
  },
  "used_topics": [
@@ -1886,11 +1891,19 @@
    "at": "2026-12-24T18:19:23.327605+00:00",
    "youtube": "CkfIya81Pzc",
    "facebook": "1022293237621085"
+  },
+  {
+   "id": "20261224181924",
+   "topic": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin Leaves a Trail",
+   "title": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin Leaves a Trail",
+   "at": "2026-12-24T18:32:42.886603+00:00",
+   "youtube": "YbaiGL0dijA",
+   "facebook": "1166114492851322"
   }
  ],
  "paused": false,
- "case_no": 14,
- "last_post_at": "2026-12-24T18:19:23.327588+00:00",
+ "case_no": 15,
+ "last_post_at": "2026-12-24T18:32:42.886586+00:00",
  "fb_resched_done": true,
  "thumb_todo": [
   {
@@ -1899,6 +1912,13 @@
    "at": "2026-12-24T18:19:09.659256+00:00",
    "tries": 0,
    "title": "She Said One Drop of Blood Could Run Hundreds of Tests... It"
+  },
+  {
+   "vid": "YbaiGL0dijA",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261224181924.jpg",
+   "at": "2026-12-24T18:32:15.265207+00:00",
+   "tries": 0,
+   "title": "A Couple Hid $4.5 Billion in Stolen Bitcoin... But Bitcoin L"
   }
  ]
 }

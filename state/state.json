@@ -1968,6 +1968,13 @@
    "created": "2026-12-25T20:25:55.747806+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225203655": {
+   "stage": "dropped",
+   "topic": "Colonel Blood 1671: tried to steal the Crown Jewels of England disguised as a priest and was caught at the gate",
+   "created": "2026-12-25T20:36:55.737413+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1999,7 +2006,8 @@
   "great-brinks-1950",
   "isabella-gardner",
   "rembrandt-bicycle",
-  "fyre-ticket"
+  "fyre-ticket",
+  "crown-jewels-blood"
  ],
  "posted": [
   {

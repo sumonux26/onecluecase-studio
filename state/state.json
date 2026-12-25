@@ -1919,6 +1919,13 @@
    "created": "2026-12-25T19:09:54.241538+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225192046": {
+   "stage": "dropped",
+   "topic": "Carlton Hotel Cannes 2013: one masked man stole 136 million dollars in jewels in under a minute",
+   "created": "2026-12-25T19:20:46.592444+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1943,7 +1950,8 @@
   "theranos-test",
   "maple-coin",
   "nice-sewer",
-  "harry-winston"
+  "harry-winston",
+  "carlton-cannes"
  ],
  "posted": [
   {

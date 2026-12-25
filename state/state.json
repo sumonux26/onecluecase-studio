@@ -1762,7 +1762,7 @@
    "fb_vid": "1166114492851322"
   },
   "20261225180149": {
-   "stage": "approved",
+   "stage": "done",
    "topic": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then Someone Talked",
    "ready": "banco-rio",
    "created": "2026-12-25T18:01:49.734087+00:00",
@@ -1871,7 +1871,19 @@
    "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261225180149/thumb.jpg",
    "duration": 40.2,
    "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261225180149.mp4",
-   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261225180149_thumb.jpg"
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261225180149_thumb.jpg",
+   "posted": {
+    "youtube": "kFdhLNB2r0E",
+    "facebook": "2232964450926096"
+   },
+   "fb_vid": "2232964450926096"
+  },
+  "20261225181555": {
+   "stage": "dropped",
+   "topic": "Bitfinex hack: a New York couple arrested in 2022 after investigators traced the stolen bitcoin through their accounts",
+   "created": "2026-12-25T18:15:55.236757+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1890,7 +1902,8 @@
   "fortaleza-tunnel",
   "theranos",
   "bitfinex",
-  "banco-rio"
+  "banco-rio",
+  "bitfinex-couple"
  ],
  "posted": [
   {
@@ -2012,11 +2025,27 @@
    "at": "2026-12-24T18:32:42.886603+00:00",
    "youtube": "YbaiGL0dijA",
    "facebook": "1166114492851322"
+  },
+  {
+   "id": "20261225180149",
+   "topic": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then Someone Talked",
+   "title": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then Someone Talked",
+   "at": "2026-12-25T18:15:54.398491+00:00",
+   "youtube": "kFdhLNB2r0E",
+   "facebook": "2232964450926096"
   }
  ],
  "paused": false,
- "case_no": 15,
- "last_post_at": "2026-12-24T18:32:42.886586+00:00",
+ "case_no": 16,
+ "last_post_at": "2026-12-25T18:15:54.398452+00:00",
  "fb_resched_done": true,
- "thumb_todo": []
+ "thumb_todo": [
+  {
+   "vid": "kFdhLNB2r0E",
+   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261225180149.jpg",
+   "at": "2026-12-25T18:14:34.475571+00:00",
+   "tries": 0,
+   "title": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then"
+  }
+ ]
 }

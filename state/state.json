@@ -1954,6 +1954,13 @@
    "created": "2026-12-25T20:04:04.055538+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225201501": {
+   "stage": "dropped",
+   "topic": "Stockholm National Museum 2000: Rembrandt and Renoir stolen by thieves escaping on a speedboat, recovered later in stings",
+   "created": "2026-12-25T20:15:01.108861+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1983,7 +1990,8 @@
   "pink-panther-tokyo",
   "stuart-tape",
   "great-brinks-1950",
-  "isabella-gardner"
+  "isabella-gardner",
+  "rembrandt-bicycle"
  ],
  "posted": [
   {

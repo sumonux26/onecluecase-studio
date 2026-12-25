@@ -1905,6 +1905,13 @@
    "created": "2026-12-25T18:48:25.400699+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225185914": {
+   "stage": "dropped",
+   "topic": "Societe Generale Nice 1976: Albert Spaggiari tunneled through the sewers into the vault and left a note: without weapons, without violence",
+   "created": "2026-12-25T18:59:14.445012+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1927,7 +1934,8 @@
   "bitfinex-couple",
   "twitter-hack-2020",
   "theranos-test",
-  "maple-coin"
+  "maple-coin",
+  "nice-sewer"
  ],
  "posted": [
   {

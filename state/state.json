@@ -1982,6 +1982,13 @@
    "created": "2026-12-25T20:47:45.002407+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225205828": {
+   "stage": "dropped",
+   "topic": "Kim Kardashian Paris robbery 2016: the elderly gang caught through DNA on tape and phone tracking",
+   "created": "2026-12-25T20:58:28.864168+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -2015,7 +2022,8 @@
   "rembrandt-bicycle",
   "fyre-ticket",
   "crown-jewels-blood",
-  "dc-cooper-tie"
+  "dc-cooper-tie",
+  "kardashian-paris"
  ],
  "posted": [
   {

@@ -2003,6 +2003,13 @@
    "created": "2026-12-25T21:20:12.234283+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225213103": {
+   "stage": "dropped",
+   "topic": "Lufthansa heist 1978 at JFK airport: millions in cash, and the crew drew attention by buying flashy cars and furs",
+   "created": "2026-12-25T21:31:03.571836+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -2039,7 +2046,8 @@
   "dc-cooper-tie",
   "kardashian-paris",
   "lottery-hack",
-  "dresden-green-vault"
+  "dresden-green-vault",
+  "lufthansa-1978"
  ],
  "posted": [
   {

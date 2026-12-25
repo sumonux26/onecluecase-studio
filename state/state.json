@@ -1884,6 +1884,13 @@
    "created": "2026-12-25T18:15:55.236757+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225182647": {
+   "stage": "dropped",
+   "topic": "Twitter hack 2020: a teenager took over famous accounts for a bitcoin scam and was traced through his own account logins",
+   "created": "2026-12-25T18:26:47.489746+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1903,7 +1910,8 @@
   "theranos",
   "bitfinex",
   "banco-rio",
-  "bitfinex-couple"
+  "bitfinex-couple",
+  "twitter-hack-2020"
  ],
  "posted": [
   {

@@ -1961,6 +1961,13 @@
    "created": "2026-12-25T20:15:01.108861+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225202555": {
+   "stage": "dropped",
+   "topic": "Fyre Festival fraud: Billy McFarland's luxury festival turned out to be tents, and his own investor emails exposed him",
+   "created": "2026-12-25T20:25:55.747806+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1991,7 +1998,8 @@
   "stuart-tape",
   "great-brinks-1950",
   "isabella-gardner",
-  "rembrandt-bicycle"
+  "rembrandt-bicycle",
+  "fyre-ticket"
  ],
  "posted": [
   {

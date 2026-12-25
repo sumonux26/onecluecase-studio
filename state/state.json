@@ -1912,6 +1912,13 @@
    "created": "2026-12-25T18:59:14.445012+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225190954": {
+   "stage": "dropped",
+   "topic": "Harry Winston Paris 2008: robbers dressed as women stole 100 million dollars in jewels, caught after a gem was found hidden in a sewer pipe",
+   "created": "2026-12-25T19:09:54.241538+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1935,7 +1942,8 @@
   "twitter-hack-2020",
   "theranos-test",
   "maple-coin",
-  "nice-sewer"
+  "nice-sewer",
+  "harry-winston"
  ],
  "posted": [
   {

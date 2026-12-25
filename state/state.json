@@ -1891,6 +1891,13 @@
    "created": "2026-12-25T18:26:47.489746+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225183734": {
+   "stage": "dropped",
+   "topic": "Theranos: Elizabeth Holmes claimed one drop of blood could run hundreds of tests, and a young employee's tip exposed the lie",
+   "created": "2026-12-25T18:37:34.330932+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1911,7 +1918,8 @@
   "bitfinex",
   "banco-rio",
   "bitfinex-couple",
-  "twitter-hack-2020"
+  "twitter-hack-2020",
+  "theranos-test"
  ],
  "posted": [
   {
@@ -2047,13 +2055,5 @@
  "case_no": 16,
  "last_post_at": "2026-12-25T18:15:54.398452+00:00",
  "fb_resched_done": true,
- "thumb_todo": [
-  {
-   "vid": "kFdhLNB2r0E",
-   "url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/th_20261225180149.jpg",
-   "at": "2026-12-25T18:14:34.475571+00:00",
-   "tries": 0,
-   "title": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then"
-  }
- ]
+ "thumb_todo": []
 }

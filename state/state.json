@@ -1898,6 +1898,13 @@
    "created": "2026-12-25T18:37:34.330932+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225184825": {
+   "stage": "dropped",
+   "topic": "Big Maple Leaf gold coin theft 2017 Berlin: a 100 kg gold coin stolen from the Bode Museum, the thieves caught partly by gold dust traces",
+   "created": "2026-12-25T18:48:25.400699+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1919,7 +1926,8 @@
   "banco-rio",
   "bitfinex-couple",
   "twitter-hack-2020",
-  "theranos-test"
+  "theranos-test",
+  "maple-coin"
  ],
  "posted": [
   {

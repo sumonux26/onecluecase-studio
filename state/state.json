@@ -1975,6 +1975,13 @@
    "created": "2026-12-25T20:36:55.737413+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225204745": {
+   "stage": "dropped",
+   "topic": "D.B. Cooper 1971: hijacked a plane for 200,000 dollars and parachuted away; a clip-on tie he left behind is still the main clue",
+   "created": "2026-12-25T20:47:45.002407+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -2007,7 +2014,8 @@
   "isabella-gardner",
   "rembrandt-bicycle",
   "fyre-ticket",
-  "crown-jewels-blood"
+  "crown-jewels-blood",
+  "dc-cooper-tie"
  ],
  "posted": [
   {

@@ -1989,6 +1989,13 @@
    "created": "2026-12-25T20:58:28.864168+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225210928": {
+   "stage": "dropped",
+   "topic": "Eddie Tipton lottery fraud: a lottery security worker rigged the number generator, caught because of a security camera video of him buying the ticket",
+   "created": "2026-12-25T21:09:28.884218+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -2023,7 +2030,8 @@
   "fyre-ticket",
   "crown-jewels-blood",
   "dc-cooper-tie",
-  "kardashian-paris"
+  "kardashian-paris",
+  "lottery-hack"
  ],
  "posted": [
   {

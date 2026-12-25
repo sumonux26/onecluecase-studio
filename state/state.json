@@ -1996,6 +1996,13 @@
    "created": "2026-12-25T21:09:28.884218+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225212012": {
+   "stage": "dropped",
+   "topic": "Dresden Green Vault heist 2019: thieves set a fire to cut the power and stole priceless jewels, later caught through investigation of the Remmo clan",
+   "created": "2026-12-25T21:20:12.234283+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -2031,7 +2038,8 @@
   "crown-jewels-blood",
   "dc-cooper-tie",
   "kardashian-paris",
-  "lottery-hack"
+  "lottery-hack",
+  "dresden-green-vault"
  ],
  "posted": [
   {

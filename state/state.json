@@ -1760,6 +1760,118 @@
     "facebook": "1166114492851322"
    },
    "fb_vid": "1166114492851322"
+  },
+  "20261225180149": {
+   "stage": "approved",
+   "topic": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then Someone Talked",
+   "ready": "banco-rio",
+   "created": "2026-12-25T18:01:49.734087+00:00",
+   "script": {
+    "id": "banco-rio",
+    "title": "THE NOTE HEIST",
+    "thumb_words": [
+     "NO",
+     "WEAPONS."
+    ],
+    "money": "MILLIONS",
+    "yt_title": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then Someone Talked",
+    "description": "In 2006 robbers took hostages with toy guns at a Banco Rio branch near Buenos Aires, emptied safe deposit boxes, and escaped through a tunnel to a storm drain.",
+    "tags": [
+     "banco rio robbery",
+     "argentina",
+     "tunnel heist",
+     "true crime",
+     "bank robbery",
+     "one clue case",
+     "shorts",
+     "heist",
+     "cartoon",
+     "buenos aires"
+    ],
+    "place": "Buenos Aires, Argentina",
+    "year": "2006",
+    "setting": "bank",
+    "villain": "thief",
+    "crew": 3,
+    "disguise": false,
+    "finder": "detective",
+    "loot": "cash",
+    "clue": "phone",
+    "found_items": [
+     "letter"
+    ],
+    "security": [
+     {
+      "icon": "safe",
+      "label": "VAULT",
+      "word": "vault"
+     },
+     {
+      "icon": "alarm",
+      "label": "POLICE",
+      "word": "police"
+     },
+     {
+      "icon": "lock",
+      "label": "SAFE BOXES",
+      "word": "boxes"
+     }
+    ],
+    "amount": "MILLIONS",
+    "sentence": "ARRESTED",
+    "beats": [
+     {
+      "line": "They robbed a bank with toy guns, and escaped by boat. Then someone talked.",
+      "word": "talked",
+      "label": "TOY GUN HEIST"
+     },
+     {
+      "line": "Argentina, 2006. A gang walked into a bank, and took everyone inside hostage.",
+      "word": "hostage",
+      "label": "HOSTAGES"
+     },
+     {
+      "line": "Hundreds of police surrounded the bank. The vault and safe boxes were locked behind them.",
+      "word": "police",
+      "label": "SURROUNDED"
+     },
+     {
+      "line": "While police waited outside, they opened boxes, and slipped away through a tunnel on a rubber boat.",
+      "word": "boat",
+      "label": "VANISHED"
+     },
+     {
+      "line": "They left a note. No weapons and no hate, it is only money.",
+      "word": "note",
+      "label": "THE NOTE"
+     },
+     {
+      "line": "Months later, the wife of one of the robbers told police who they were.",
+      "word": "wife",
+      "label": "THE CLUE"
+     },
+     {
+      "line": "The gang was found, and most of them were arrested.",
+      "word": "arrested",
+      "label": "CAUGHT"
+     },
+     {
+      "line": "Their guns were toys, and nobody got hurt. Was it the perfect plan?",
+      "word": "perfect",
+      "label": "PERFECT PLAN?"
+     }
+    ],
+    "topic": "They Robbed a Bank With Toy Guns and Escaped by Boat... Then Someone Talked",
+    "number": 16
+   },
+   "script_model": "hand-written",
+   "number": 16,
+   "thumb_look": "caught",
+   "video": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261225180149/case.mp4",
+   "thumb": "/home/runner/work/onecluecase-studio/onecluecase-studio/studio/../work/20261225180149/thumb.jpg",
+   "duration": 40.2,
+   "video_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261225180149.mp4",
+   "thumb_url": "https://github.com/sumonux26/onecluecase-studio/releases/download/media/oc_20261225180149_thumb.jpg"
   }
  },
  "used_topics": [
@@ -1777,7 +1889,8 @@
   "maple-leaf",
   "fortaleza-tunnel",
   "theranos",
-  "bitfinex"
+  "bitfinex",
+  "banco-rio"
  ],
  "posted": [
   {

@@ -1947,6 +1947,13 @@
    "created": "2026-12-25T19:53:11.992375+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225200404": {
+   "stage": "dropped",
+   "topic": "Isabella Stewart Gardner Museum heist 1990: thieves dressed as police, 13 artworks worth 500 million dollars still missing",
+   "created": "2026-12-25T20:04:04.055538+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1975,7 +1982,8 @@
   "carlton-cannes",
   "pink-panther-tokyo",
   "stuart-tape",
-  "great-brinks-1950"
+  "great-brinks-1950",
+  "isabella-gardner"
  ],
  "posted": [
   {

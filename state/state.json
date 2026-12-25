@@ -1926,6 +1926,13 @@
    "created": "2026-12-25T19:20:46.592444+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225193132": {
+   "stage": "dropped",
+   "topic": "Pink Panthers jewel thieves: a member identified by DNA after the 2004 Ginza Tokyo jewelry robbery",
+   "created": "2026-12-25T19:31:32.888961+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1951,7 +1958,8 @@
   "maple-coin",
   "nice-sewer",
   "harry-winston",
-  "carlton-cannes"
+  "carlton-cannes",
+  "pink-panther-tokyo"
  ],
  "posted": [
   {

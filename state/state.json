@@ -1940,6 +1940,13 @@
    "created": "2026-12-25T19:42:24.802404+00:00",
    "ready": null,
    "quota_told": true
+  },
+  "20261225195311": {
+   "stage": "dropped",
+   "topic": "Great Brink's Robbery 1950 Boston: 2.7 million stolen, cracked when one gang member started talking days before the deadline ran out",
+   "created": "2026-12-25T19:53:11.992375+00:00",
+   "ready": null,
+   "quota_told": true
   }
  },
  "used_topics": [
@@ -1967,7 +1974,8 @@
   "harry-winston",
   "carlton-cannes",
   "pink-panther-tokyo",
-  "stuart-tape"
+  "stuart-tape",
+  "great-brinks-1950"
  ],
  "posted": [
   {
